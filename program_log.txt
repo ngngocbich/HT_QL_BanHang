@@ -1,0 +1,2885 @@
+[2025-06-08 15:23:38] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 15:23:44] Hien thi hoa don
+Bat dau hien thi hoa don
+--------------------------------
+[2025-06-08 15:23:49] THEM MAT HANG
+Bat dau them mat hang moi
+--------------------------------
+=> THONG BAO: Ma mat hang da ton tai: . Da cap nhat so luong.
+
+CONSOLE OUTPUT: "Ma trung. Cap nhat so luong"
+
+[2025-06-08 15:23:58] Hien thi hoa don
+Bat dau hien thi hoa don
+--------------------------------
+[2025-06-08 15:25:02] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 15:25:04] Hien thi danh sach mat hang
+Bat dau hien thi danh sach mat hang
+--------------------------------
+[2025-06-08 15:25:23] THEM MAT HANG
+Bat dau them mat hang moi
+--------------------------------
+=> THONG BAO: Da them mat hang: Ngoi but Thien Long
+
+THONG TIN MAT HANG:
+- Ma mat hang: MH00007
+- Ten: Ngoi but Thien Long
+- Don vi: cai
+- Don gia: 500
+- So luong: 50
+CONSOLE OUTPUT: "Da them thanh cong"
+
+[2025-06-08 15:35:45] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 15:35:48] Hien thi danh sach mat hang
+Bat dau hien thi danh sach mat hang
+--------------------------------
+[2025-06-08 15:35:52] THEM MAT HANG
+Bat dau them mat hang moi
+--------------------------------
+=> THONG BAO: Da them mat hang: Hop dung but
+
+[2025-06-08 15:36:15] THONG TIN MAT HANG
+- Ma mat hang: MH00008
+- Ten: Hop dung but
+- Don vi: hop
+- Don gia: 50000
+- So luong: 10
+CONSOLE OUTPUT: "Da them thanh cong"
+--------------------------------
+[2025-06-08 15:46:10] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 15:46:12] THEM MAT HANG
+Bat dau them mat hang moi
+--------------------------------
+INPUT: Nhap ma mat hang = 
+=> THONG BAO: Da them mat hang: Khan tay
+
+[2025-06-08 15:46:36] THONG TIN MAT HANG
+- Ma mat hang: 
+- Ten: Khan tay
+- Don vi: chiec
+- Don gia: 40000
+- So luong: 5
+CONSOLE OUTPUT: "Da them thanh cong"
+--------------------------------
+[2025-06-08 20:34:20] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 20:34:22] THEM MAT HANG
+Bat dau them mat hang moi
+--------------------------------
+[2025-06-08 20:34:51] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 20:34:53] THEM MAT HANG
+Bat dau them mat hang moi
+--------------------------------
+[2025-06-08 20:46:32] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 20:46:34] THEM MAT HANG
+Bat dau them mat hang moi
+--------------------------------
+[2025-06-08 20:46:34] THEM MAT HANG
+Bat dau them mat hang moi
+--------------------------------
+[2025-06-08 20:49:03] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 20:49:06] THEM MAT HANG
+Bat dau them mat hang moi
+--------------------------------
+[2025-06-08 20:49:06] THEM MAT HANG
+Bat dau them mat hang moi
+--------------------------------
+[2025-06-08 21:01:52] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 21:01:55] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 21:07:13] Bat dau chuong trinh
+--------------------------------
+[2025-06-08 21:44:17] Them mat hang
+--------------------------------
+[2025-06-08 21:44:20] Them mat hang - Nhap ma mat hang
+MH001
+--------------------------------
+[2025-06-08 21:44:20] Them mat hang - Loi
+Ma mat hang khong dung dinh dang: MH001
+--------------------------------
+[2025-06-08 21:44:25] Them mat hang - Nhap ma mat hang
+MH00001
+--------------------------------
+[2025-06-08 21:44:33] Them mat hang
+Ma mat hang da ton tai: MH00001
+--------------------------------
+[2025-06-08 21:44:34] Them mat hang
+--------------------------------
+[2025-06-08 21:44:39] Them mat hang - Nhap ma mat hang
+MH00011
+--------------------------------
+[2025-06-08 21:44:55] Them mat hang - Thong tin mat hang
+Ten: Gang tay, Gia: 30000, So luong: 10
+--------------------------------
+[2025-06-08 21:44:55] Them mat hang
+Them mat hang thanh cong: MH00011
+--------------------------------
+[2025-06-08 21:46:04] Them mat hang
+--------------------------------
+[2025-06-08 21:46:08] Them mat hang - Nhap ma mat hang
+MH00012
+--------------------------------
+[2025-06-08 21:46:30] Them mat hang - Thong tin mat hang
+Ten: Sieu nhan, Gia: 100000, So luong: 10
+--------------------------------
+[2025-06-08 21:46:30] Them mat hang
+Them mat hang thanh cong: MH00012
+--------------------------------
+[2025-06-08 21:48:35] Them mat hang
+--------------------------------
+[2025-06-08 21:48:44] Them mat hang
+--------------------------------
+[2025-06-08 21:48:47] Them mat hang - Nhap ma mat hang
+MH00015
+--------------------------------
+[2025-06-08 21:48:59] Them mat hang - Thong tin mat hang
+Ten: Cong chua, Gia: 100000, So luong: 10
+--------------------------------
+[2025-06-08 21:49:03] Them mat hang
+Them mat hang thanh cong: MH00015
+--------------------------------
+[2025-06-08 22:05:46] Sua mat hang
+--------------------------------
+[2025-06-08 22:05:51] Sua mat hang - Nhap ma mat hang
+MH00002
+--------------------------------
+[2025-06-08 22:05:51] Sua mat hang - Tim thay
+Thong tin hien tai: Ten: Tay, Don vi: chiec, Don gia: 3000, So luong: 50
+--------------------------------
+[2025-06-08 22:05:51] Sua mat hang - Thong tin hien tai
+Ten: Tay, Don vi: chiec, Don gia: 3000, So luong: 50
+--------------------------------
+[2025-06-08 22:06:00] Sua mat hang - Thong tin cap nhat
+Ten: Tay, Don vi: chiec, Don gia: 5000, So luong: 50
+--------------------------------
+[2025-06-08 22:06:08] Sua mat hang
+Cap nhat thanh cong: MH00002
+--------------------------------
+[2025-06-08 22:13:38] Xoa mat hang
+--------------------------------
+[2025-06-08 22:13:39] Xoa mat hang - Nhap ma mat hang
+01
+--------------------------------
+[2025-06-08 22:13:39] Xoa mat hang - Loi
+Ma mat hang khong dung dinh dang: 01
+--------------------------------
+[2025-06-08 22:13:52] Xoa mat hang - Nhap ma mat hang
+MH00001
+--------------------------------
+[2025-06-08 22:13:52] Xoa mat hang - Tim thay mat hang can xoa
+Thong tin hien tai: Ten: But, Don vi: chiec, Don gia: 5000, So luong: 50
+--------------------------------
+[2025-06-08 22:14:01] Xoa mat hang
+Xoa thanh cong mat hang: MH00001
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+Bat dau hien thi danh sach mat hang.
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+Ma so      Ten                  Don vi     Don gia              So luong            
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00002    Tay                  chiec      5000                 50                  
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00003    Hop but mau          hop        20000                50                  
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00004    Moc khoa             cai        15000                20                  
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00005    But xoa              cai        20000                30                  
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00006    Cap sach             cai        100000               50                  
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00007    Ngoi but Thien Long  cai        500                  50                  
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00008    Hop dung but         hop        50000                10                  
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00009    Khan tay             chiec      40000                5                   
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00011    Gang tay             doi        30000                10                  
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00012    Sieu nhan            con        100000               10                  
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+MH00015    Cong chua            con        100000               10                  
+--------------------------------
+[2025-06-08 22:20:50] Hien thi mat hang
+Ket thuc hien thi danh sach mat hang.
+--------------------------------
+[2025-06-08 22:48:23] Them hoa don
+--------------------------------
+[2025-06-08 22:48:23] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 22:48:23] Them hoa don
+So hoa don duoc tao: HD000001
+--------------------------------
+[2025-06-08 22:49:07] Them hoa don
+Ngay hoa don: 12/12/2020
+--------------------------------
+[2025-06-08 22:49:07] Them hoa don
+Them thanh cong hoa don: HD000001 | Ngay: 12/12/2020 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+Bat dau hien thi danh sach mat hang.
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+Ma so      Ten                  Don vi     Don gia              So luong            
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00002    Tay                  chiec      5000                 50                  
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00003    Hop but mau          hop        20000                50                  
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00004    Moc khoa             cai        15000                20                  
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00005    But xoa              cai        20000                30                  
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00006    Cap sach             cai        100000               50                  
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00007    Ngoi but Thien Long  cai        500                  50                  
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00008    Hop dung but         hop        50000                10                  
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00009    Khan tay             chiec      40000                5                   
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00011    Gang tay             doi        30000                10                  
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00012    Sieu nhan            con        100000               10                  
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+MH00015    Cong chua            con        100000               10                  
+--------------------------------
+[2025-06-08 22:57:28] Hien thi mat hang
+Ket thuc hien thi danh sach mat hang.
+--------------------------------
+[2025-06-08 23:01:36] Hien thi hoa don
+--------------------------------
+[2025-06-08 23:01:36] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-08 23:01:36] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-08 23:01:36] Hien thi danh sach hoa don
+HD000001 | Ngay: 12/12/2020 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-08 23:01:36] Hien thi danh sach hoa don
+Tong cong: 1 hoa don
+--------------------------------
+[2025-06-08 23:02:48] Hien thi hoa don
+--------------------------------
+[2025-06-08 23:02:48] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-08 23:02:48] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-08 23:02:48] Hien thi danh sach hoa don
+HD000001 | Ngay: 12/12/2020 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-08 23:02:48] Hien thi danh sach hoa don
+Tong cong: 1 hoa don
+--------------------------------
+[2025-06-08 23:07:31] Hien thi hoa don
+--------------------------------
+[2025-06-08 23:07:31] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-08 23:07:31] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-08 23:07:31] Hien thi danh sach hoa don
+HD000001 | Ngay: 12/12/2020 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-08 23:07:31] Hien thi danh sach hoa don
+Tong cong: 1 hoa don
+--------------------------------
+[2025-06-08 23:08:03] Hien thi hoa don
+--------------------------------
+[2025-06-08 23:08:03] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-08 23:08:03] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-08 23:08:03] Hien thi danh sach hoa don
+HD000001 | Ngay: 12/12/2020 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-08 23:08:03] Hien thi danh sach hoa don
+Tong cong: 1 hoa don
+--------------------------------
+[2025-06-08 23:08:59] Hien thi hoa don
+--------------------------------
+[2025-06-08 23:08:59] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-08 23:08:59] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-08 23:08:59] Hien thi danh sach hoa don
+HD000001 | Ngay: 12/12/2020 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-08 23:08:59] Hien thi danh sach hoa don
+Tong cong: 1 hoa don
+--------------------------------
+[2025-06-08 23:10:11] Hien thi hoa don
+--------------------------------
+[2025-06-08 23:10:11] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-08 23:10:11] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-08 23:10:11] Hien thi danh sach hoa don
+HD000001 | Ngay: 12/12/2020 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-08 23:10:11] Hien thi danh sach hoa don
+Tong cong: 1 hoa don
+--------------------------------
+[2025-06-08 23:19:36] Sua hoa don
+--------------------------------
+[2025-06-08 23:19:36] Sua hoa don
+Bat dau sua hoa don
+--------------------------------
+[2025-06-08 23:19:39] Sua hoa don
+Nhap so hoa don: HD000001
+--------------------------------
+[2025-06-08 23:19:39] Sua hoa don
+Thong tin cu - Ngay: 12/12/2020, Chiet khau: 0.00%, Tong tien: 0.00, Thanh toan: 0.00
+--------------------------------
+[2025-06-08 23:19:47] Sua hoa don
+Ngay nhap 'cbjssk' khong hop le
+--------------------------------
+[2025-06-08 23:19:59] Sua hoa don
+Cap nhat ngay hoa don moi: 011/12/2010a
+--------------------------------
+[2025-06-08 23:20:19] Them mat hang
+--------------------------------
+[2025-06-08 23:20:37] Them hoa don
+--------------------------------
+[2025-06-08 23:20:37] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:20:37] Them hoa don
+So hoa don duoc tao: HD000002
+--------------------------------
+[2025-06-08 23:20:50] Them hoa don
+Ngay hoa don: 11/12/2023
+--------------------------------
+[2025-06-08 23:20:50] Them hoa don
+Them thanh cong hoa don: HD000002 | Ngay: 11/12/2023 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-08 23:24:53] Them hoa don
+--------------------------------
+[2025-06-08 23:24:53] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:24:53] Them hoa don
+So hoa don duoc tao: HD000003
+--------------------------------
+[2025-06-08 23:27:00] Them hoa don
+--------------------------------
+[2025-06-08 23:27:00] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:27:00] Them hoa don
+So hoa don duoc tao: HD000003
+--------------------------------
+[2025-06-08 23:29:29] Them hoa don
+--------------------------------
+[2025-06-08 23:29:29] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:29:29] Them hoa don
+So hoa don duoc tao: HD000003
+--------------------------------
+[2025-06-08 23:30:11] Them hoa don
+Ngay hoa don: 12/12/2019
+--------------------------------
+[2025-06-08 23:30:11] Them hoa don
+Them thanh cong hoa don: HD000003 | Ngay: 12/12/2019 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-08 23:34:18] Them hoa don
+--------------------------------
+[2025-06-08 23:34:18] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:34:18] Them hoa don
+So hoa don duoc tao: HD000004
+--------------------------------
+[2025-06-08 23:34:25] Them hoa don
+Ngay hoa don: 12/12/112
+--------------------------------
+[2025-06-08 23:34:25] Them hoa don
+Them thanh cong hoa don: HD000004 | Ngay: 12/12/112 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-08 23:35:35] Them hoa don
+--------------------------------
+[2025-06-08 23:35:35] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:35:35] Them hoa don
+So hoa don duoc tao: HD000005
+--------------------------------
+[2025-06-08 23:36:00] Them hoa don
+Ngay hoa don: 12/12/2011
+--------------------------------
+[2025-06-08 23:36:00] Them hoa don
+Them thanh cong hoa don: HD000005 | Ngay: 12/12/2011 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-08 23:40:31] Them hoa don
+--------------------------------
+[2025-06-08 23:40:31] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:40:31] Them hoa don
+So hoa don duoc tao: HD000006
+--------------------------------
+[2025-06-08 23:40:37] Them hoa don
+Ngay hoa don: 11/12/2021
+--------------------------------
+[2025-06-08 23:40:37] Them hoa don
+Them thanh cong hoa don: HD000006 | Ngay: 11/12/2021 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-08 23:47:46] Them hoa don
+--------------------------------
+[2025-06-08 23:47:46] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:47:46] Them hoa don
+So hoa don duoc tao: HD000007
+--------------------------------
+[2025-06-08 23:50:11] Them hoa don
+--------------------------------
+[2025-06-08 23:50:11] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:50:11] Them hoa don
+So hoa don duoc tao: HD000007
+--------------------------------
+[2025-06-08 23:54:16] Them hoa don
+--------------------------------
+[2025-06-08 23:54:16] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:54:16] Them hoa don
+So hoa don duoc tao: HD000007
+--------------------------------
+[2025-06-08 23:55:02] Them hoa don
+--------------------------------
+[2025-06-08 23:55:02] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:55:02] Them hoa don
+So hoa don duoc tao: HD000007
+--------------------------------
+[2025-06-08 23:55:06] Them hoa don
+Ngay hoa don: 12/12/2021
+--------------------------------
+[2025-06-08 23:55:06] Them hoa don
+Them thanh cong hoa don: HD000007 | Ngay: 12/12/2021 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-08 23:55:11] Them hoa don
+--------------------------------
+[2025-06-08 23:55:11] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:55:11] Them hoa don
+So hoa don duoc tao: HD000008
+--------------------------------
+[2025-06-08 23:56:16] Them hoa don
+--------------------------------
+[2025-06-08 23:56:16] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:56:16] Them hoa don
+So hoa don duoc tao: HD000008
+--------------------------------
+[2025-06-08 23:56:21] Them hoa don
+Ngay hoa don: 12/12/2019
+--------------------------------
+[2025-06-08 23:56:21] Them hoa don
+Them thanh cong hoa don: HD000008 | Ngay: 12/12/2019 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-08 23:57:01] Them hoa don
+--------------------------------
+[2025-06-08 23:57:01] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:57:01] Them hoa don
+So hoa don duoc tao: HD000009
+--------------------------------
+[2025-06-08 23:57:05] Them hoa don
+Ngay hoa don: 12/12/2018
+--------------------------------
+[2025-06-08 23:57:05] Them hoa don
+Them thanh cong hoa don: HD000009 | Ngay: 12/12/2018 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-08 23:58:18] Them hoa don
+--------------------------------
+[2025-06-08 23:58:18] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-08 23:58:18] Them hoa don
+So hoa don duoc tao: HD000010
+--------------------------------
+[2025-06-08 23:58:23] Them hoa don
+Ngay hoa don: 12/12/2025
+--------------------------------
+[2025-06-08 23:58:23] Them hoa don
+Them thanh cong hoa don: HD000010 | Ngay: 12/12/2025 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 00:00:20] Them hoa don
+--------------------------------
+[2025-06-09 00:00:20] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:00:20] Them hoa don
+So hoa don duoc tao: HD000011
+--------------------------------
+[2025-06-09 00:04:30] Them hoa don
+--------------------------------
+[2025-06-09 00:04:30] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:04:30] Them hoa don
+So hoa don duoc tao: HD000011
+--------------------------------
+[2025-06-09 00:04:37] Them hoa don
+Ngay hoa don: 12/12/2021
+--------------------------------
+[2025-06-09 00:04:37] Them hoa don
+Them thanh cong hoa don: HD000011 | Ngay: 12/12/2021 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 00:07:41] Them hoa don
+--------------------------------
+[2025-06-09 00:07:41] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:07:41] Them hoa don
+So hoa don duoc tao: HD000012
+--------------------------------
+[2025-06-09 00:08:15] Them hoa don
+--------------------------------
+[2025-06-09 00:08:15] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:08:15] Them hoa don
+So hoa don duoc tao: HD000012
+--------------------------------
+[2025-06-09 00:08:57] Them hoa don
+--------------------------------
+[2025-06-09 00:08:57] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:08:57] Them hoa don
+So hoa don duoc tao: HD825176370
+--------------------------------
+[2025-06-09 00:09:21] Them hoa don
+--------------------------------
+[2025-06-09 00:09:21] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:09:21] Them hoa don
+So hoa don duoc tao: HD825176370
+--------------------------------
+[2025-06-09 00:09:36] Them hoa don
+--------------------------------
+[2025-06-09 00:09:36] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:09:36] Them hoa don
+So hoa don duoc tao: HD825176370
+--------------------------------
+[2025-06-09 00:11:42] Them hoa don
+--------------------------------
+[2025-06-09 00:11:42] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:11:42] Them hoa don
+So hoa don duoc tao: HD825176370
+--------------------------------
+[2025-06-09 00:12:00] Them hoa don
+--------------------------------
+[2025-06-09 00:12:00] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:12:00] Them hoa don
+So hoa don duoc tao: HD825176370
+--------------------------------
+[2025-06-09 00:33:33] Them hoa don
+--------------------------------
+[2025-06-09 00:33:33] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:33:33] Them hoa don
+So hoa don duoc tao: HD825176370
+--------------------------------
+[2025-06-09 00:34:25] Them hoa don
+--------------------------------
+[2025-06-09 00:34:25] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:34:25] Them hoa don
+So hoa don duoc tao: HD825176370
+--------------------------------
+[2025-06-09 00:37:42] Them hoa don
+--------------------------------
+[2025-06-09 00:37:42] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:37:42] Them hoa don
+So hoa don duoc tao: HD825176370
+--------------------------------
+[2025-06-09 00:37:45] Them hoa don
+Ngay hoa don: 12/12/2021
+--------------------------------
+[2025-06-09 00:37:45] Them hoa don
+Them thanh cong hoa don: HD825176370 | Ngay: 12/12/2021 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 00:37:53] Them hoa don
+--------------------------------
+[2025-06-09 00:37:53] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:37:53] Them hoa don
+So hoa don duoc tao: HD825176370
+--------------------------------
+[2025-06-09 00:38:11] Them hoa don
+--------------------------------
+[2025-06-09 00:38:11] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:38:11] Them hoa don
+So hoa don duoc tao: HD825176370
+--------------------------------
+[2025-06-09 00:40:36] Them hoa don
+--------------------------------
+[2025-06-09 00:40:36] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:40:36] Them hoa don
+So hoa don duoc tao: HD000001
+--------------------------------
+[2025-06-09 00:40:56] Them hoa don
+--------------------------------
+[2025-06-09 00:40:56] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 00:40:56] Them hoa don
+So hoa don duoc tao: HD000001
+--------------------------------
+[2025-06-09 00:41:07] Them hoa don
+Ngay hoa don: 21/12/2021
+--------------------------------
+[2025-06-09 00:41:07] Them hoa don
+Them thanh cong hoa don: HD000001 | Ngay: 21/12/2021 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 00:44:46] Sua hoa don
+--------------------------------
+[2025-06-09 00:44:46] Sua hoa don
+Bat dau sua hoa don
+--------------------------------
+[2025-06-09 00:44:48] Sua hoa don
+Nhap so hoa don: HD000001
+--------------------------------
+[2025-06-09 00:44:48] Sua hoa don
+Thong tin cu - Ngay: 21/12/2021, Chiet khau: 0.00%, Tong tien: 0.00, Thanh toan: 0.00
+--------------------------------
+[2025-06-09 00:44:56] Sua hoa don
+Ngay nhap '21/12/2020a' khong hop le
+--------------------------------
+[2025-06-09 00:45:04] Sua hoa don
+Cap nhat ngay hoa don moi: 20/12/2019
+--------------------------------
+[2025-06-09 00:45:20] Sua hoa don
+Cap nhat chiet khau moi: 0.00%
+--------------------------------
+[2025-06-09 00:45:20] Sua hoa don
+Cap nhat thanh cong HD000001: Ngay: 20/12/2019, Chiet khau: 20.00%, Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:00:27] Sua hoa don
+--------------------------------
+[2025-06-09 01:00:28] Sua hoa don
+Bat dau sua hoa don
+--------------------------------
+[2025-06-09 01:00:29] Sua hoa don
+Nhap so hoa don: HD000001
+--------------------------------
+[2025-06-09 01:00:29] Sua hoa don
+Thong tin cu - Ngay: 20/12/2019, Chiet khau: 0.00%, Tong tien: 0.00, Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:00:40] Sua hoa don
+Cap nhat chiet khau moi: 0.00%
+--------------------------------
+[2025-06-09 01:00:40] Sua hoa don
+Cap nhat thanh cong HD000001: Ngay: 20/12/2019, Chiet khau: 10.00%, Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:00:45] Hien thi hoa don
+--------------------------------
+[2025-06-09 01:00:45] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 01:00:45] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 01:00:45] Hien thi danh sach hoa don
+HD000001 | Ngay: 20/12/2019 | Tong tien: 0.00 | Chiet khau: 10.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:00:45] Hien thi danh sach hoa don
+Tong cong: 1 hoa don
+--------------------------------
+[2025-06-09 01:00:50] Them hoa don
+--------------------------------
+[2025-06-09 01:00:50] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 01:00:50] Them hoa don
+So hoa don duoc tao: HD000002
+--------------------------------
+[2025-06-09 01:00:55] Them hoa don
+Ngay hoa don: 10/12/2005
+--------------------------------
+[2025-06-09 01:00:55] Them hoa don
+Them thanh cong hoa don: HD000002 | Ngay: 10/12/2005 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 01:01:00] Them hoa don
+--------------------------------
+[2025-06-09 01:01:00] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 01:01:00] Them hoa don
+So hoa don duoc tao: HD1101004801
+--------------------------------
+[2025-06-09 01:01:15] Them hoa don
+Ngay hoa don: 10/12/2020
+--------------------------------
+[2025-06-09 01:01:15] Them hoa don
+Them thanh cong hoa don: HD1101004801 | Ngay: 10/12/2020 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 01:01:18] Hien thi hoa don
+--------------------------------
+[2025-06-09 01:01:18] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 01:01:18] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 01:01:18] Hien thi danh sach hoa don
+HD000001 | Ngay: 20/12/2019 | Tong tien: 0.00 | Chiet khau: 10.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:01:18] Hien thi danh sach hoa don
+HD1101004800 | Ngay:  | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:01:18] Hien thi danh sach hoa don
+HD000000 | Ngay:  | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:01:18] Hien thi danh sach hoa don
+Tong cong: 3 hoa don
+--------------------------------
+[2025-06-09 01:01:59] Them hoa don
+--------------------------------
+[2025-06-09 01:01:59] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 01:01:59] Them hoa don
+So hoa don duoc tao: HD000001
+--------------------------------
+[2025-06-09 01:02:04] Them hoa don
+Ngay hoa don: 10/12/2025
+--------------------------------
+[2025-06-09 01:02:04] Them hoa don
+Them thanh cong hoa don: HD000001 | Ngay: 10/12/2025 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 01:02:07] Them hoa don
+--------------------------------
+[2025-06-09 01:02:07] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 01:02:07] Them hoa don
+So hoa don duoc tao: HD000002
+--------------------------------
+[2025-06-09 01:02:14] Them hoa don
+Ngay hoa don: 10/01/2024
+--------------------------------
+[2025-06-09 01:02:14] Them hoa don
+Them thanh cong hoa don: HD000002 | Ngay: 10/01/2024 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 01:02:17] Them hoa don
+--------------------------------
+[2025-06-09 01:02:17] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 01:02:17] Them hoa don
+So hoa don duoc tao: HD000003
+--------------------------------
+[2025-06-09 01:02:23] Them hoa don
+Ngay hoa don: 15/03/2020
+--------------------------------
+[2025-06-09 01:02:23] Them hoa don
+Them thanh cong hoa don: HD000003 | Ngay: 15/03/2020 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 01:02:27] Sua hoa don
+--------------------------------
+[2025-06-09 01:02:27] Sua hoa don
+Bat dau sua hoa don
+--------------------------------
+[2025-06-09 01:02:27] Sua hoa don
+Nhap rong, yeu cau nhap lai.
+--------------------------------
+[2025-06-09 01:02:34] Sua hoa don
+Nhap so hoa don: HD000001
+--------------------------------
+[2025-06-09 01:02:34] Sua hoa don
+Thong tin cu - Ngay: 10/12/2025, Chiet khau: 0.00%, Tong tien: 0.00, Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:02:38] Sua hoa don
+Cap nhat chiet khau moi: 0.00%
+--------------------------------
+[2025-06-09 01:02:38] Sua hoa don
+Cap nhat thanh cong HD000001: Ngay: 10/12/2025, Chiet khau: 10.00%, Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:02:44] Them hoa don
+--------------------------------
+[2025-06-09 01:02:44] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 01:02:44] Them hoa don
+So hoa don duoc tao: HD000004
+--------------------------------
+[2025-06-09 01:02:52] Them hoa don
+Ngay hoa don: 16/05/2023
+--------------------------------
+[2025-06-09 01:02:52] Them hoa don
+Them thanh cong hoa don: HD000004 | Ngay: 16/05/2023 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 01:02:58] Xoa hoa don
+--------------------------------
+[2025-06-09 01:02:58] Xoa hoa don
+Nhap rong, yeu cau nhap lai.
+--------------------------------
+[2025-06-09 01:03:08] Xoa hoa don
+Nguoi dung nhap so hoa don: 4
+--------------------------------
+[2025-06-09 01:03:08] Xoa hoa don
+Khong the mo file chi tiet don hang: CTDH.BIN
+--------------------------------
+[2025-06-09 01:03:16] Hien thi hoa don
+--------------------------------
+[2025-06-09 01:03:16] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 01:03:16] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 01:03:16] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/12/2025 | Tong tien: 0.00 | Chiet khau: 10.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:03:16] Hien thi danh sach hoa don
+HD000002 | Ngay: 10/01/2024 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:03:16] Hien thi danh sach hoa don
+HD000003 | Ngay: 15/03/2020 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:03:16] Hien thi danh sach hoa don
+HD000004 | Ngay: 16/05/2023 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:03:16] Hien thi danh sach hoa don
+Tong cong: 4 hoa don
+--------------------------------
+[2025-06-09 01:20:50] Them chi tiet don hang
+--------------------------------
+[2025-06-09 01:20:50] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 01:20:52] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 01:20:57] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00001
+--------------------------------
+[2025-06-09 01:20:57] Them chi tiet don hang
+Mat hang MH00001 khong ton tai
+--------------------------------
+[2025-06-09 01:21:07] Them mat hang
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+Bat dau hien thi danh sach mat hang.
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+Ma so      Ten                  Don vi     Don gia              So luong            
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00002    Tay                  chiec      5000                 50                  
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00003    Hop but mau          hop        20000                50                  
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00004    Moc khoa             cai        15000                20                  
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00005    But xoa              cai        20000                30                  
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00006    Cap sach             cai        100000               50                  
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00007    Ngoi but Thien Long  cai        500                  50                  
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00008    Hop dung but         hop        50000                10                  
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00009    Khan tay             chiec      40000                5                   
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00011    Gang tay             doi        30000                10                  
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00012    Sieu nhan            con        100000               10                  
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+MH00015    Cong chua            con        100000               10                  
+--------------------------------
+[2025-06-09 01:21:16] Hien thi mat hang
+Ket thuc hien thi danh sach mat hang.
+--------------------------------
+[2025-06-09 01:21:28] Them chi tiet don hang
+--------------------------------
+[2025-06-09 01:21:28] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 01:21:30] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 01:21:34] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00002
+--------------------------------
+[2025-06-09 01:21:37] Them chi tiet don hang
+Nguoi dung nhap so luong: 5
+--------------------------------
+[2025-06-09 01:21:37] Them chi tiet don hang
+Them CTDH thanh cong: HD000001, MH MH00002, SL 5, Don gia 5000, Thanh tien -0.00
+--------------------------------
+[2025-06-09 01:21:37] Them chi tiet don hang
+Cap nhat hoa don HD000001: Tong tien = 0.00, Thanh toan = 22500.00
+--------------------------------
+[2025-06-09 01:24:59] Them chi tiet don hang
+--------------------------------
+[2025-06-09 01:24:59] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 01:25:00] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 01:25:04] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00002
+--------------------------------
+[2025-06-09 01:25:04] Them chi tiet don hang
+CTDH voi HD000001 va MH MH00002 da ton tai
+--------------------------------
+[2025-06-09 01:25:07] Them chi tiet don hang
+--------------------------------
+[2025-06-09 01:25:07] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 01:25:08] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 01:25:13] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00003
+--------------------------------
+[2025-06-09 01:25:17] Them chi tiet don hang
+Nguoi dung nhap so luong: 12
+--------------------------------
+[2025-06-09 01:25:17] Them chi tiet don hang
+Them CTDH thanh cong: HD000001, MH MH00003, SL 12, Don gia 20000, Thanh tien 240000.00
+--------------------------------
+[2025-06-09 01:25:17] Them chi tiet don hang
+Cap nhat hoa don HD000001: Tong tien = 0.00, Thanh toan = 238500.00
+--------------------------------
+[2025-06-09 01:26:08] Hien thi hoa don
+--------------------------------
+[2025-06-09 01:26:08] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 01:26:08] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 01:26:08] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/12/2025 | Tong tien: 265000.00 | Chiet khau: 10.00 | Thanh toan: 238500.00
+--------------------------------
+[2025-06-09 01:26:08] Hien thi danh sach hoa don
+HD000002 | Ngay: 10/01/2024 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:26:08] Hien thi danh sach hoa don
+HD000003 | Ngay: 15/03/2020 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:26:08] Hien thi danh sach hoa don
+HD000004 | Ngay: 16/05/2023 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:26:08] Hien thi danh sach hoa don
+Tong cong: 4 hoa don
+--------------------------------
+[2025-06-09 01:31:59] Them chi tiet don hang
+--------------------------------
+[2025-06-09 01:31:59] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 01:32:01] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 01:32:06] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00004
+--------------------------------
+[2025-06-09 01:32:08] Them chi tiet don hang
+Nguoi dung nhap so luong: 1
+--------------------------------
+[2025-06-09 01:32:08] Them chi tiet don hang
+Them CTDH thanh cong: HD000001, MH MH00004, SL 1, Don gia 15000, Thanh tien 15000.00
+--------------------------------
+[2025-06-09 01:32:08] DEBUG
+Hoa don truoc cap nhat: tong_tien = 0.00, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 01:32:08] DEBUG
+Sau khi cap nhat: tong_tien = 0.00, thanh_toan = 0.00
+--------------------------------
+[2025-06-09 01:32:08] Them chi tiet don hang
+Cap nhat hoa don HD000001: Tong tien = 0.00, Thanh toan = 252000.00
+--------------------------------
+[2025-06-09 01:39:50] Them chi tiet don hang
+--------------------------------
+[2025-06-09 01:39:50] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 01:39:52] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 2
+--------------------------------
+[2025-06-09 01:39:58] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00006
+--------------------------------
+[2025-06-09 01:39:59] Them chi tiet don hang
+Nguoi dung nhap so luong: 3
+--------------------------------
+[2025-06-09 01:39:59] Them chi tiet don hang
+Them CTDH thanh cong: HD000002, MH MH00006, SL 3, Don gia 100000, Thanh tien 300000.00
+--------------------------------
+[2025-06-09 01:39:59] DEBUG
+Hoa don truoc cap nhat: tong_tien = 0.00, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 01:39:59] DEBUG
+Sau khi cap nhat: tong_tien = 0.00, thanh_toan = 0.00
+--------------------------------
+[2025-06-09 01:39:59] Them chi tiet don hang
+Cap nhat hoa don HD000002: Tong tien = 0.00, Thanh toan = 300000.00
+--------------------------------
+[2025-06-09 01:47:46] Them chi tiet don hang
+--------------------------------
+[2025-06-09 01:47:46] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 01:47:55] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 4
+--------------------------------
+[2025-06-09 01:48:00] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00002
+--------------------------------
+[2025-06-09 01:48:01] Them chi tiet don hang
+Nguoi dung nhap so luong: 1
+--------------------------------
+[2025-06-09 01:48:01] Them chi tiet don hang
+Them CTDH thanh cong: HD000004, MH MH00002, SL 1, Don gia 5000, Thanh tien 5000.00
+--------------------------------
+[2025-06-09 01:48:01] DEBUG
+Truoc update: tong_tien = 0.00, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 01:48:01] DEBUG
+Sau update: tong_tien = 0.00, thanh_toan = 0.00
+--------------------------------
+[2025-06-09 01:50:32] Them chi tiet don hang
+--------------------------------
+[2025-06-09 01:50:32] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 01:50:34] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 01:50:37] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00002
+--------------------------------
+[2025-06-09 01:50:39] Them chi tiet don hang
+Nguoi dung nhap so luong: 5
+--------------------------------
+[2025-06-09 01:50:39] Them chi tiet don hang
+Them CTDH thanh cong: HD000001, MH MH00002, SL 5, Don gia 5000, Thanh tien 25000.00
+--------------------------------
+[2025-06-09 01:50:39] DEBUG
+Hoa don truoc cap nhat: tong_tien = 0.00, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 01:50:39] DEBUG
+Sau khi cap nhat: tong_tien = 0.00, thanh_toan = 0.00
+--------------------------------
+[2025-06-09 01:50:39] Them chi tiet don hang
+Cap nhat hoa don HD000001: Tong tien = 0.00, Thanh toan = 274500.00
+--------------------------------
+[2025-06-09 01:51:43] Hien thi hoa don
+--------------------------------
+[2025-06-09 01:51:43] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 01:51:43] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 01:51:43] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/12/2025 | Tong tien: 305000.00 | Chiet khau: 10.00 | Thanh toan: 274500.00
+--------------------------------
+[2025-06-09 01:51:43] Hien thi danh sach hoa don
+HD000002 | Ngay: 10/01/2024 | Tong tien: 300000.00 | Chiet khau: 0.00 | Thanh toan: 300000.00
+--------------------------------
+[2025-06-09 01:51:43] Hien thi danh sach hoa don
+HD000003 | Ngay: 15/03/2020 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 01:51:43] Hien thi danh sach hoa don
+HD000004 | Ngay: 16/05/2023 | Tong tien: 5000.00 | Chiet khau: 0.00 | Thanh toan: 5000.00
+--------------------------------
+[2025-06-09 01:51:43] Hien thi danh sach hoa don
+Tong cong: 4 hoa don
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+Bat dau hien thi danh sach mat hang.
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+Ma so      Ten                  Don vi     Don gia              So luong            
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00002    Tay                  chiec      5000                 39                  
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00003    Hop but mau          hop        20000                38                  
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00004    Moc khoa             cai        15000                19                  
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00005    But xoa              cai        20000                30                  
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00006    Cap sach             cai        100000               47                  
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00007    Ngoi but Thien Long  cai        500                  50                  
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00008    Hop dung but         hop        50000                10                  
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00009    Khan tay             chiec      40000                5                   
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00011    Gang tay             doi        30000                10                  
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00012    Sieu nhan            con        100000               10                  
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+MH00015    Cong chua            con        100000               10                  
+--------------------------------
+[2025-06-09 01:55:00] Hien thi mat hang
+Ket thuc hien thi danh sach mat hang.
+--------------------------------
+[2025-06-09 02:16:45] Sua chi tiet don hang
+--------------------------------
+[2025-06-09 02:16:45] Sua chi tiet don hang
+Bat dau sua chi tiet don hang
+--------------------------------
+[2025-06-09 02:17:37] Sua chi tiet don hang
+--------------------------------
+[2025-06-09 02:17:37] Sua chi tiet don hang
+Bat dau sua chi tiet don hang
+--------------------------------
+[2025-06-09 02:17:49] Cap nhat kho
+Da tru -3 kho MH MH00002. Con lai: 42
+--------------------------------
+[2025-06-09 02:17:49] Cap nhat CTHD
+SoHD=HD000001, MaMH=MH00002, SL: 5 -> 2, ThanhTien: 25000.00 -> 10000.00
+--------------------------------
+[2025-06-09 02:17:49] Cap nhat HoaDon
+HD000001: TongTien 0.00, ThanhToan 261000.00 -> 0.00
+--------------------------------
+[2025-06-09 02:17:49] Hoan thanh
+Da cap nhat chi tiet don hang thanh cong.
+--------------------------------
+[2025-06-09 04:24:49] Them mat hang
+--------------------------------
+[2025-06-09 04:25:11] Them mat hang - Nhap ma mat hang
+MH1
+--------------------------------
+[2025-06-09 04:25:11] Them mat hang - Loi
+Ma mat hang khong dung dinh dang: MH1
+--------------------------------
+[2025-06-09 04:25:24] Them mat hang - Nhap ma mat hang
+MH00001
+--------------------------------
+[2025-06-09 04:29:02] Them mat hang - Thong tin mat hang
+Ten: Bo do dung hoc tap, Gia: 20000, So luong: 10
+--------------------------------
+[2025-06-09 04:36:30] Sua mat hang
+--------------------------------
+[2025-06-09 04:36:44] Sua mat hang - Nhap ma mat hang
+MH01
+--------------------------------
+[2025-06-09 04:36:44] Sua mat hang - Loi
+Ma mat hang khong dung dinh dang: MH01
+--------------------------------
+[2025-06-09 04:36:50] Sua mat hang - Nhap ma mat hang
+MH00002
+--------------------------------
+[2025-06-09 04:36:50] Sua mat hang - Tim thay
+Thong tin hien tai: Ten: Tay, Don vi: chiec, Don gia: 5000, So luong: 42
+--------------------------------
+[2025-06-09 04:36:50] Sua mat hang - Thong tin hien tai
+Ten: Tay, Don vi: chiec, Don gia: 5000, So luong: 42
+--------------------------------
+[2025-06-09 04:37:20] Sua mat hang - Thong tin cap nhat
+Ten: Tay, Don vi: chiec, Don gia: 5000, So luong: 40
+--------------------------------
+[2025-06-09 04:41:04] Sua mat hang
+Cap nhat thanh cong: MH00002
+--------------------------------
+[2025-06-09 04:41:08] Xoa mat hang
+--------------------------------
+[2025-06-09 04:41:16] Xoa mat hang - Nhap ma mat hang
+MH00004
+--------------------------------
+[2025-06-09 04:41:16] Xoa mat hang - Tim thay mat hang can xoa
+Thong tin hien tai: Ten: Moc khoa, Don vi: cai, Don gia: 15000, So luong: 19
+--------------------------------
+[2025-06-09 05:14:48] Them hoa don
+--------------------------------
+[2025-06-09 05:14:48] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 05:14:48] Them hoa don
+So hoa don duoc tao: HD000005
+--------------------------------
+[2025-06-09 05:15:10] Them hoa don
+Ngay hoa don: 21/10/2005
+--------------------------------
+[2025-06-09 05:15:10] Them hoa don
+Them thanh cong hoa don: HD000005 | Ngay: 21/10/2005 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 05:15:45] Them hoa don
+--------------------------------
+[2025-06-09 05:15:45] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 05:15:45] Them hoa don
+So hoa don duoc tao: HD000006
+--------------------------------
+[2025-06-09 05:15:50] Them hoa don
+Ngay hoa don: 21/12/2021
+--------------------------------
+[2025-06-09 05:15:50] Them hoa don
+Them thanh cong hoa don: HD000006 | Ngay: 21/12/2021 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 05:16:01] Them hoa don
+--------------------------------
+[2025-06-09 05:16:01] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 05:16:01] Them hoa don
+So hoa don duoc tao: HD000007
+--------------------------------
+[2025-06-09 05:16:10] Them hoa don
+Ngay hoa don: 12/10/2001
+--------------------------------
+[2025-06-09 05:16:10] Them hoa don
+Them thanh cong hoa don: HD000007 | Ngay: 12/10/2001 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 05:16:36] Xoa hoa don
+--------------------------------
+[2025-06-09 05:16:39] Xoa hoa don
+Nguoi dung nhap so hoa don: 5
+--------------------------------
+[2025-06-09 05:16:39] Xoa hoa don
+Da xoa hoa don HD000005 thanh cong.
+--------------------------------
+[2025-06-09 05:16:42] Them hoa don
+--------------------------------
+[2025-06-09 05:16:42] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 05:16:42] Them hoa don
+So hoa don duoc tao: HD000008
+--------------------------------
+[2025-06-09 05:16:49] Them hoa don
+Ngay hoa don: 20/10/2000
+--------------------------------
+[2025-06-09 05:16:49] Them hoa don
+Them thanh cong hoa don: HD000008 | Ngay: 20/10/2000 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 06:59:21] Them hoa don
+--------------------------------
+[2025-06-09 06:59:21] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 06:59:21] Them hoa don
+So hoa don duoc tao: HD000009
+--------------------------------
+[2025-06-09 06:59:31] Them hoa don
+Ngay hoa don: 12/02/2005
+--------------------------------
+[2025-06-09 06:59:31] Them hoa don
+Them thanh cong hoa don: HD000009 | Ngay: 12/02/2005 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 06:59:41] Them hoa don
+--------------------------------
+[2025-06-09 06:59:41] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 06:59:41] Them hoa don
+So hoa don duoc tao: HD000010
+--------------------------------
+[2025-06-09 06:59:48] Them hoa don
+Ngay hoa don: 12/10/2021
+--------------------------------
+[2025-06-09 06:59:48] Them hoa don
+Them thanh cong hoa don: HD000010 | Ngay: 12/10/2021 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 07:01:26] Them hoa don
+--------------------------------
+[2025-06-09 07:01:26] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 07:01:26] Them hoa don
+So hoa don duoc tao: HD000001
+--------------------------------
+[2025-06-09 07:02:15] Them hoa don
+Ngay hoa don: 12/02/2014
+--------------------------------
+[2025-06-09 07:02:15] Them hoa don
+Them thanh cong hoa don: HD000001 | Ngay: 12/02/2014 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 07:14:48] Sua hoa don
+--------------------------------
+[2025-06-09 07:14:48] Sua hoa don
+Bat dau sua hoa don
+--------------------------------
+[2025-06-09 07:14:50] Sua hoa don
+Nhap so hoa don: HD000001
+--------------------------------
+[2025-06-09 07:14:50] Sua hoa don
+Thong tin cu - Ngay: 12/02/2014, Chiet khau: 0.00%, Tong tien: 0.00, Thanh toan: 0.00
+--------------------------------
+[2025-06-09 07:14:58] Sua hoa don
+Ngay nhap '10/10/20222' khong hop le
+--------------------------------
+[2025-06-09 07:15:05] Sua hoa don
+Ngay nhap '10/19/2021' khong hop le
+--------------------------------
+[2025-06-09 07:15:10] Sua hoa don
+Cap nhat ngay hoa don moi: 10/09/2021
+--------------------------------
+[2025-06-09 07:15:14] Sua hoa don
+Cap nhat chiet khau moi: 0.00%
+--------------------------------
+[2025-06-09 07:15:14] Sua hoa don
+Cap nhat thanh cong HD000001: Ngay: 10/09/2021, Chiet khau: 10.00%, Thanh toan: 0.00
+--------------------------------
+[2025-06-09 07:27:16] Xoa hoa don
+--------------------------------
+[2025-06-09 07:27:17] Xoa hoa don
+Nguoi dung nhap so hoa don: 2
+--------------------------------
+[2025-06-09 07:27:17] Xoa hoa don
+Khong tim thay hoa don HD000002
+--------------------------------
+[2025-06-09 07:27:23] Xoa hoa don
+--------------------------------
+[2025-06-09 07:27:24] Xoa hoa don
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 07:27:24] Xoa hoa don
+Khong xoa duoc hoa don HD000001 vi co lien ket voi chi tiet don hang.
+--------------------------------
+[2025-06-09 07:27:42] Xoa hoa don
+--------------------------------
+[2025-06-09 07:27:44] Xoa hoa don
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 07:27:44] Xoa hoa don
+Khong the mo file chi tiet don hang: CTDH.BIN
+--------------------------------
+[2025-06-09 07:35:27] Hien thi hoa don
+--------------------------------
+[2025-06-09 07:35:27] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 07:35:27] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 07:35:27] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/09/2021 | Tong tien: 0.00 | Chiet khau: 10.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 07:35:27] Hien thi danh sach hoa don
+Tong cong: 1 hoa don
+--------------------------------
+[2025-06-09 07:35:49] Them hoa don
+--------------------------------
+[2025-06-09 07:35:49] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 07:35:49] Them hoa don
+So hoa don duoc tao: HD000002
+--------------------------------
+[2025-06-09 07:35:54] Them hoa don
+Ngay hoa don: 10/2/2021
+--------------------------------
+[2025-06-09 07:35:54] Them hoa don
+Them thanh cong hoa don: HD000002 | Ngay: 10/2/2021 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 07:35:59] Them hoa don
+--------------------------------
+[2025-06-09 07:35:59] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 07:35:59] Them hoa don
+So hoa don duoc tao: HD000003
+--------------------------------
+[2025-06-09 07:36:04] Them hoa don
+Ngay hoa don: 20/10/2005
+--------------------------------
+[2025-06-09 07:36:04] Them hoa don
+Them thanh cong hoa don: HD000003 | Ngay: 20/10/2005 | Tong tien: 0 | Chiet khau: 0 | Thanh toan: 0
+--------------------------------
+[2025-06-09 07:36:10] Hien thi hoa don
+--------------------------------
+[2025-06-09 07:36:10] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 07:36:10] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 07:36:10] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/09/2021 | Tong tien: 0.00 | Chiet khau: 10.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 07:36:10] Hien thi danh sach hoa don
+HD000002 | Ngay: 10/2/2021 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 07:36:10] Hien thi danh sach hoa don
+HD000003 | Ngay: 20/10/2005 | Tong tien: 0.00 | Chiet khau: 0.00 | Thanh toan: 0.00
+--------------------------------
+[2025-06-09 07:36:10] Hien thi danh sach hoa don
+Tong cong: 3 hoa don
+--------------------------------
+[2025-06-09 07:36:20] Them chi tiet don hang
+--------------------------------
+[2025-06-09 07:36:20] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 07:36:21] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 07:36:26] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00001
+--------------------------------
+[2025-06-09 07:36:28] Them chi tiet don hang
+Nguoi dung nhap so luong: 3
+--------------------------------
+[2025-06-09 07:36:28] Them chi tiet don hang
+Them CTDH thanh cong: HD000001, MH MH00001, SL 3, Don gia 20000, Thanh tien 60000.00
+--------------------------------
+[2025-06-09 07:36:28] DEBUG
+Hoa don truoc cap nhat: tong_tien = 0.00, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 07:36:28] DEBUG
+Sau khi cap nhat: tong_tien = 0.00, thanh_toan = 0.00
+--------------------------------
+[2025-06-09 07:36:28] Them chi tiet don hang
+Cap nhat hoa don HD000001: Tong tien = 0.00, Thanh toan = 54000.00
+--------------------------------
+[2025-06-09 07:47:26] Tim kiem mat hang
+--------------------------------
+[2025-06-09 07:47:26] Tim kiem mat hang - Bat dau
+--------------------------------
+[2025-06-09 07:47:30] Tim kiem mat hang - Nhap ma mat hang
+MH00001
+--------------------------------
+[2025-06-09 07:47:30] Mo file thanh cong
+Dang tim kiem ma mat hang: MH00001
+--------------------------------
+[2025-06-09 07:47:30] Tim thay mat hang
+Ma: MH00001, Ten: Bo do dung hoc tap, Don gia: 20000, So luong: 7
+--------------------------------
+[2025-06-09 07:47:30] Ket qua tim kiem
+Tim thay mat hang: MH00001
+--------------------------------
+[2025-06-09 07:55:15] Tim kiem mat hang
+--------------------------------
+[2025-06-09 07:55:15] Tim kiem mat hang - Bat dau
+--------------------------------
+[2025-06-09 07:55:19] Tim kiem mat hang - Nhap ma mat hang
+MH00006
+--------------------------------
+[2025-06-09 07:55:19] Mo file thanh cong
+Dang tim kiem ma mat hang: MH00006
+--------------------------------
+[2025-06-09 07:55:19] Tim thay mat hang
+Ma: MH00006, Ten: Cap sach, Don gia: 100000, So luong: 47
+--------------------------------
+[2025-06-09 07:55:19] Ket qua tim kiem
+Tim thay mat hang: MH00006
+--------------------------------
+[2025-06-09 07:55:25] Tim kiem mat hang
+--------------------------------
+[2025-06-09 07:55:25] Tim kiem mat hang - Bat dau
+--------------------------------
+[2025-06-09 07:55:28] Tim kiem mat hang - Nhap ma mat hang
+MH00020
+--------------------------------
+[2025-06-09 07:55:28] Mo file thanh cong
+Dang tim kiem ma mat hang: MH00020
+--------------------------------
+[2025-06-09 07:55:28] Ket qua tim kiem
+Khong tim thay mat hang: MH00020
+--------------------------------
+[2025-06-09 07:56:27] Tim kiem mat hang
+--------------------------------
+[2025-06-09 07:56:27] Tim kiem mat hang - Bat dau
+--------------------------------
+[2025-06-09 07:56:30] Tim kiem mat hang - Nhap ma mat hang
+MH00020
+--------------------------------
+[2025-06-09 07:56:30] Mo file thanh cong
+Dang tim kiem ma mat hang: MH00020
+--------------------------------
+[2025-06-09 07:56:30] Ket qua tim kiem
+Khong tim thay mat hang: MH00020
+--------------------------------
+[2025-06-09 07:57:27] Tim kiem mat hang
+--------------------------------
+[2025-06-09 07:57:27] Tim kiem mat hang - Bat dau
+--------------------------------
+[2025-06-09 07:57:30] Tim kiem mat hang - Nhap ma mat hang
+MH00020
+--------------------------------
+[2025-06-09 07:57:30] Mo file thanh cong
+Dang tim kiem ma mat hang: MH00020
+--------------------------------
+[2025-06-09 07:57:30] Ket qua tim kiem
+Khong tim thay mat hang: MH00020
+
+--------------------------------
+[2025-06-09 07:57:46] Tim kiem mat hang
+--------------------------------
+[2025-06-09 07:57:46] Tim kiem mat hang - Bat dau
+--------------------------------
+[2025-06-09 07:57:49] Tim kiem mat hang - Nhap ma mat hang
+MH00020
+--------------------------------
+[2025-06-09 07:57:49] Mo file thanh cong
+Dang tim kiem ma mat hang: MH00020
+--------------------------------
+[2025-06-09 07:57:49] Ket qua tim kiem
+Khong tim thay mat hang: MH00020
+--------------------------------
+[2025-06-09 08:19:17] Tim kiem hoa don
+--------------------------------
+[2025-06-09 08:19:17] Tim kiem hoa don - Bat dau
+--------------------------------
+[2025-06-09 08:19:19] Tim thay hoa don
+So HD: HD000001 - Ngay: 10/09/2021
+--------------------------------
+[2025-06-09 08:19:19] Chi tiet don hang
+Ma MH: MH00001, SL: 3, DON GIA: 20000, THANH TIEN: 60000.00
+--------------------------------
+[2025-06-09 08:19:19] Tim kiem hoa don - Ket thuc
+Hoan tat tim kiem HD000001
+--------------------------------
+[2025-06-09 08:28:41] Tim kiem hoa don
+--------------------------------
+[2025-06-09 08:28:41] Tim kiem hoa don - Bat dau
+--------------------------------
+[2025-06-09 08:28:42] Tim thay hoa don
+So HD: HD000001 - Ngay: 10/09/2021
+--------------------------------
+[2025-06-09 08:28:42] Chi tiet don hang
+Ma MH: MH00001, SL: 3, DON GIA: 20000, THANH TIEN: 60000.00
+--------------------------------
+[2025-06-09 08:28:42] Tim kiem hoa don - Ket thuc
+Hoan tat tim kiem HD000001
+--------------------------------
+[2025-06-09 08:31:38] Tim kiem hoa don
+--------------------------------
+[2025-06-09 08:31:38] Tim kiem hoa don - Bat dau
+--------------------------------
+[2025-06-09 08:31:39] Tim thay hoa don
+So HD: HD000001 - Ngay: 10/09/2021
+--------------------------------
+[2025-06-09 08:31:39] Chi tiet don hang
+Ma MH: MH00001, SL: 3, DON GIA: 20000, THANH TIEN: 60000
+--------------------------------
+[2025-06-09 08:31:39] Tim kiem hoa don - Ket thuc
+Hoan tat tim kiem HD000001
+--------------------------------
+[2025-06-09 08:34:58] Tim kiem hoa don
+--------------------------------
+[2025-06-09 08:34:58] Tim kiem hoa don - Bat dau
+--------------------------------
+[2025-06-09 08:34:59] Tim thay hoa don
+So HD: HD000001 - Ngay: 10/09/2021
+--------------------------------
+[2025-06-09 08:34:59] Chi tiet don hang
+Ma MH: MH00001, SL: 3, DON GIA: 20000, THANH TIEN: 60000
+--------------------------------
+[2025-06-09 08:34:59] Tim kiem hoa don - Ket thuc
+Hoan tat tim kiem HD000001
+--------------------------------
+[2025-06-09 08:51:52] Hien thi hoa don day du
+--------------------------------
+[2025-06-09 08:51:52] Hien thi hoa don day du - Bat dau
+--------------------------------
+[2025-06-09 08:51:54] Chi tiet
+MH: MH00001, SL: 3, DG: 20000, THANH TIEN: 60000
+--------------------------------
+[2025-06-09 08:51:54] Hien thi hoa don day du - Ket thuc
+HD000001
+--------------------------------
+[2025-06-09 08:53:21] Hien thi hoa don day du
+--------------------------------
+[2025-06-09 08:53:21] Hien thi hoa don day du - Bat dau
+--------------------------------
+[2025-06-09 08:53:23] Chi tiet
+MH: MH00001, SL: 3, DG: 20000, THANH TIEN: 60000
+--------------------------------
+[2025-06-09 08:53:23] Hien thi hoa don day du - Ket thuc
+HD000001
+--------------------------------
+[2025-06-09 08:54:31] Hien thi hoa don day du
+--------------------------------
+[2025-06-09 08:54:31] Hien thi hoa don day du - Bat dau
+--------------------------------
+[2025-06-09 08:54:32] Chi tiet
+MH: MH00001, SL: 3, DG: 20000, THANH TIEN: 60000
+--------------------------------
+[2025-06-09 08:54:32] Hien thi hoa don day du - Ket thuc
+HD000001
+--------------------------------
+[2025-06-09 09:07:15] Thong ke theo ngay
+--------------------------------
+[2025-06-09 09:07:15] Thong ke doanh thu theo ngay - Bat dau
+--------------------------------
+[2025-06-09 09:07:22] Nhap ngay
+Ngay duoc nhap: 10/02/2021
+--------------------------------
+[2025-06-09 09:07:22] Tong hop
+So hoa don: 0 | Tong doanh thu: 0.00
+--------------------------------
+[2025-06-09 09:07:22] Thong ke doanh thu theo ngay - Ket thuc
+Ngay: 10/02/2021
+--------------------------------
+[2025-06-09 09:39:29] Thong ke theo thang
+--------------------------------
+[2025-06-09 09:39:33] Thong ke doanh thu
+Nguoi dung nhap thang: 02
+--------------------------------
+[2025-06-09 09:39:33] Loi nhap lieu
+Thang khong hop le: 02
+--------------------------------
+[2025-06-09 09:39:39] Thong ke theo thang
+--------------------------------
+[2025-06-09 09:39:40] Thong ke doanh thu
+Nguoi dung nhap thang: 1
+--------------------------------
+[2025-06-09 09:39:40] Loi nhap lieu
+Thang khong hop le: 1
+--------------------------------
+[2025-06-09 09:47:54] Thong ke theo thang
+--------------------------------
+[2025-06-09 09:47:56] Thong ke doanh thu
+Nguoi dung nhap thang: 10
+--------------------------------
+[2025-06-09 09:47:56] Loi nhap lieu
+Thang khong hop le: 10
+--------------------------------
+[2025-06-09 09:48:55] Thong ke theo thang
+--------------------------------
+[2025-06-09 09:48:57] Thong ke doanh thu
+Nguoi dung nhap thang: 2/10
+--------------------------------
+[2025-06-09 09:48:57] Mo file
+Mo file hoa don thanh cong: HD.BIN
+--------------------------------
+[2025-06-09 09:48:57] Dong file
+Da dong file: HD.BIN
+--------------------------------
+[2025-06-09 09:48:57] Thong ke hoan tat
+Thang: 2/10 - So HD: 0 - Doanh thu: 0
+--------------------------------
+[2025-06-09 09:49:23] Thong ke theo thang
+--------------------------------
+[2025-06-09 09:49:27] Thong ke doanh thu
+Nguoi dung nhap thang: 20/10
+--------------------------------
+[2025-06-09 09:49:27] Loi nhap lieu
+Thang khong hop le: 20/10
+--------------------------------
+[2025-06-09 09:49:31] Thong ke theo thang
+--------------------------------
+[2025-06-09 09:49:34] Thong ke doanh thu
+Nguoi dung nhap thang: 10/02
+--------------------------------
+[2025-06-09 09:49:34] Mo file
+Mo file hoa don thanh cong: HD.BIN
+--------------------------------
+[2025-06-09 09:49:34] Dong file
+Da dong file: HD.BIN
+--------------------------------
+[2025-06-09 09:49:34] Thong ke hoan tat
+Thang: 10/02 - So HD: 0 - Doanh thu: 0
+--------------------------------
+[2025-06-09 09:54:23] Thong ke theo nam
+--------------------------------
+[2025-06-09 09:54:25] Thong ke doanh thu
+Nguoi dung nhap nam: 2020
+--------------------------------
+[2025-06-09 09:54:25] Mo file
+Mo file hoa don thanh cong: HD.BIN
+--------------------------------
+[2025-06-09 09:54:25] Thong ke hoan tat
+Nam: 2020 - So HD: 0 - Doanh thu: 0
+--------------------------------
+[2025-06-09 10:11:57] Them chi tiet don hang
+--------------------------------
+[2025-06-09 10:11:57] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 10:12:02] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 10:12:05] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00001
+--------------------------------
+[2025-06-09 10:12:05] Them chi tiet don hang
+CTDH voi HD000001 va MH MH00001 da ton tai
+--------------------------------
+[2025-06-09 10:12:12] Them chi tiet don hang
+--------------------------------
+[2025-06-09 10:12:12] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 10:12:13] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 10:12:16] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00002
+--------------------------------
+[2025-06-09 10:12:18] Them chi tiet don hang
+Nguoi dung nhap so luong: 5
+--------------------------------
+[2025-06-09 10:12:18] Them chi tiet don hang
+Them CTDH thanh cong: HD000001, MH MH00002, SL 5, Don gia 5000, Thanh tien 25000.00
+--------------------------------
+[2025-06-09 10:12:18] DEBUG
+Hoa don truoc cap nhat: tong_tien = 0.00, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 10:12:18] DEBUG
+Sau khi cap nhat: tong_tien = 0.00, thanh_toan = 0.00
+--------------------------------
+[2025-06-09 10:12:18] Them chi tiet don hang
+Cap nhat hoa don HD000001: Tong tien = 0.00, Thanh toan = 76500.00
+--------------------------------
+[2025-06-09 10:16:33] Them chi tiet don hang
+--------------------------------
+[2025-06-09 10:16:33] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 10:16:35] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 10:16:39] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00003
+--------------------------------
+[2025-06-09 10:16:40] Them chi tiet don hang
+Nguoi dung nhap so luong: 5
+--------------------------------
+[2025-06-09 10:16:40] Them chi tiet don hang
+Them CTDH thanh cong: HD000001, MH MH00003, SL 5, Don gia 20000, Thanh tien 100000.00
+--------------------------------
+[2025-06-09 10:16:40] DEBUG
+Hoa don truoc cap nhat: tong_tien = 0, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 10:16:40] DEBUG
+Sau khi cap nhat: tong_tien = 0, Tong thanh_toan = 0
+--------------------------------
+[2025-06-09 10:16:40] Them chi tiet don hang
+Cap nhat hoa don HD000001: Tong tien = 0.00, Thanh toan = 166500.00
+--------------------------------
+[2025-06-09 10:28:38] Sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:28:38] Sua chi tiet don hang
+Bat dau sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:28:46] Cap nhat kho
+Da tru 2 kho MH MH00001. Con lai: 5
+--------------------------------
+[2025-06-09 10:28:46] Cap nhat CTHD
+SoHD=HD000001, MaMH=MH00001, SL: 3 -> 5, ThanhTien: 60000.00 -> 100000.00
+--------------------------------
+[2025-06-09 10:28:46] Cap nhat HoaDon
+HD000001: TongTien 0.00, ThanhToan 202500.00 -> 0.00
+--------------------------------
+[2025-06-09 10:28:46] Hoan thanh
+Da cap nhat chi tiet don hang thanh cong.
+--------------------------------
+[2025-06-09 10:28:52] Hien thi chi tiet don hang
+--------------------------------
+[2025-06-09 10:31:03] Hien thi chi tiet don hang
+--------------------------------
+[2025-06-09 10:31:21] Sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:31:21] Sua chi tiet don hang
+Bat dau sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:31:25] Loi
+Khong tim thay CTHD voi SoHD=HD000002, MaMH=MH00002
+--------------------------------
+[2025-06-09 10:31:28] Sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:31:28] Sua chi tiet don hang
+Bat dau sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:31:33] Loi
+Ma mat hang sai dinh dang: MH0001
+--------------------------------
+[2025-06-09 10:31:37] Loi
+Khong tim thay CTHD voi SoHD=HD000002, MaMH=MH00001
+--------------------------------
+[2025-06-09 10:31:39] Sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:31:39] Sua chi tiet don hang
+Bat dau sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:31:50] Thong bao
+So luong khong thay doi: 5
+--------------------------------
+[2025-06-09 10:32:10] Hien thi hoa don
+--------------------------------
+[2025-06-09 10:32:10] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 10:32:10] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 10:32:10] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/09/2021 | Tong tien: 225000 | Chiet khau: 10.00 | Thanh toan: 202500
+--------------------------------
+[2025-06-09 10:32:10] Hien thi danh sach hoa don
+HD000002 | Ngay: 10/2/2021 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 10:32:10] Hien thi danh sach hoa don
+HD000003 | Ngay: 20/10/2005 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 10:32:10] Hien thi danh sach hoa don
+Tong cong: 3 hoa don
+--------------------------------
+[2025-06-09 10:32:27] Them hoa don
+--------------------------------
+[2025-06-09 10:32:27] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 10:32:27] Them hoa don
+So hoa don duoc tao: HD000004
+--------------------------------
+[2025-06-09 10:32:38] Them hoa don
+Ngay hoa don: 20/10/2020
+--------------------------------
+[2025-06-09 10:32:38] Them hoa don
+Them thanh cong hoa don: HD000004 | Ngay: 20/10/2020 | Tong tien: 0 | Chiet khau: 0.00 | Tong thanh toan: 0
+--------------------------------
+[2025-06-09 10:32:53] Ket thuc chuong trinh
+--------------------------------
+[2025-06-09 10:41:37] Them chi tiet don hang
+--------------------------------
+[2025-06-09 10:41:37] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 10:41:38] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 10:41:42] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00005
+--------------------------------
+[2025-06-09 10:41:44] Them chi tiet don hang
+Nguoi dung nhap so luong: 9
+--------------------------------
+[2025-06-09 10:41:44] Them chi tiet don hang
+Them CTDH thanh cong: HD000001, MH MH00005, SL 9, Don gia 20000, Thanh tien 180000
+--------------------------------
+[2025-06-09 10:41:44] DEBUG
+Hoa don truoc cap nhat: tong_tien = 0, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 10:41:44] DEBUG
+Sau khi cap nhat: tong_tien = 0, Tong thanh_toan = 0
+--------------------------------
+[2025-06-09 10:41:44] Them chi tiet don hang
+Cap nhat hoa don HD000001: Tong tien = 0, Tong thanh toan = 364500
+--------------------------------
+[2025-06-09 10:42:15] Them chi tiet don hang
+--------------------------------
+[2025-06-09 10:42:15] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 10:42:16] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 10:42:19] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00005
+--------------------------------
+[2025-06-09 10:42:19] Them chi tiet don hang
+CTDH voi HD000001 va MH MH00005 da ton tai
+--------------------------------
+[2025-06-09 10:42:32] Them chi tiet don hang
+--------------------------------
+[2025-06-09 10:42:32] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 10:42:34] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 10:42:38] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00001
+--------------------------------
+[2025-06-09 10:42:38] Them chi tiet don hang
+CTDH voi HD000001 va MH MH00001 da ton tai
+--------------------------------
+[2025-06-09 10:42:42] Them chi tiet don hang
+--------------------------------
+[2025-06-09 10:42:42] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 10:42:43] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 10:42:46] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00006
+--------------------------------
+[2025-06-09 10:42:49] Them chi tiet don hang
+Nguoi dung nhap so luong: 60
+--------------------------------
+[2025-06-09 10:42:49] Them chi tiet don hang
+Khong du hang: Con 47, yeu cau 60
+--------------------------------
+[2025-06-09 10:43:35] Them chi tiet don hang
+--------------------------------
+[2025-06-09 10:43:35] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 10:43:37] Them chi tiet don hang
+Nhap sai dinh dang so hoa don: 'a'
+--------------------------------
+[2025-06-09 10:54:37] Sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:54:37] Sua chi tiet don hang
+Bat dau sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:55:35] Sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:55:35] Sua chi tiet don hang
+Bat dau sua chi tiet don hang
+--------------------------------
+[2025-06-09 10:55:40] Cap nhat kho
+Da tru 5 kho MH MH00001. Con lai: 0
+--------------------------------
+[2025-06-09 10:55:40] Cap nhat CTHD
+SoHD=HD000001, MaMH=MH00001, SL: 5 -> 10, ThanhTien: 100000.00 -> 200000.00
+--------------------------------
+[2025-06-09 10:55:40] Cap nhat HoaDon
+HD000001: TongTien 0.00, ThanhToan 454500.00 -> 0.00
+--------------------------------
+[2025-06-09 10:55:40] Hoan thanh
+Da cap nhat chi tiet don hang thanh cong.
+--------------------------------
+[2025-06-09 11:02:54] Them hoa don
+--------------------------------
+[2025-06-09 11:02:54] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 11:02:54] Them hoa don
+So hoa don duoc tao: HD000005
+--------------------------------
+[2025-06-09 11:02:58] Them hoa don
+Ngay hoa don: 12/10/2020
+--------------------------------
+[2025-06-09 11:02:58] Them hoa don
+Them thanh cong hoa don: HD000005 | Ngay: 12/10/2020 | Tong tien: 0 | Chiet khau: 0.00 | Tong thanh toan: 0
+--------------------------------
+[2025-06-09 11:03:01] Them hoa don
+--------------------------------
+[2025-06-09 11:03:01] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 11:03:01] Them hoa don
+So hoa don duoc tao: HD000006
+--------------------------------
+[2025-06-09 11:03:07] Them hoa don
+Ngay hoa don: 12/12/2020
+--------------------------------
+[2025-06-09 11:03:07] Them hoa don
+Them thanh cong hoa don: HD000006 | Ngay: 12/12/2020 | Tong tien: 0 | Chiet khau: 0.00 | Tong thanh toan: 0
+--------------------------------
+[2025-06-09 11:03:11] Hien thi hoa don
+--------------------------------
+[2025-06-09 11:03:11] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 11:03:11] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 11:03:11] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/09/2021 | Tong tien: 505000 | Chiet khau: 10.00 | Thanh toan: 454500
+--------------------------------
+[2025-06-09 11:03:11] Hien thi danh sach hoa don
+HD000002 | Ngay: 10/2/2021 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 11:03:11] Hien thi danh sach hoa don
+HD000003 | Ngay: 20/10/2005 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 11:03:11] Hien thi danh sach hoa don
+HD000004 | Ngay: 20/10/2020 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 11:03:11] Hien thi danh sach hoa don
+HD000005 | Ngay: 12/10/2020 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 11:03:11] Hien thi danh sach hoa don
+HD000006 | Ngay: 12/12/2020 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 11:03:11] Hien thi danh sach hoa don
+Tong cong: 6 hoa don
+--------------------------------
+[2025-06-09 11:03:28] Them chi tiet don hang
+--------------------------------
+[2025-06-09 11:03:28] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 11:03:28] Them chi tiet don hang
+Nhap sai dinh dang so hoa don: ''
+--------------------------------
+[2025-06-09 11:03:29] Them chi tiet don hang
+Nhap sai dinh dang so hoa don: ''
+--------------------------------
+[2025-06-09 11:03:34] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 2
+--------------------------------
+[2025-06-09 11:03:38] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00001
+--------------------------------
+[2025-06-09 11:03:39] Them chi tiet don hang
+Nguoi dung nhap so luong: 4
+--------------------------------
+[2025-06-09 11:03:39] Them chi tiet don hang
+Khong du hang: Con 0, yeu cau 4
+--------------------------------
+[2025-06-09 11:03:44] Them chi tiet don hang
+--------------------------------
+[2025-06-09 11:03:44] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 11:03:47] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 2
+--------------------------------
+[2025-06-09 11:03:50] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00005
+--------------------------------
+[2025-06-09 11:03:51] Them chi tiet don hang
+Nguoi dung nhap so luong: 2
+--------------------------------
+[2025-06-09 11:03:51] Them chi tiet don hang
+Them CTDH thanh cong: HD000002, MH MH00005, SL 2, Don gia 20000, Thanh tien 40000
+--------------------------------
+[2025-06-09 11:03:51] DEBUG
+Hoa don truoc cap nhat: tong_tien = 0, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 11:03:51] DEBUG
+Sau khi cap nhat: tong_tien = 0, Tong thanh_toan = 0
+--------------------------------
+[2025-06-09 11:03:51] Them chi tiet don hang
+Cap nhat hoa don HD000002: Tong tien = 0, Tong thanh toan = 40000
+--------------------------------
+[2025-06-09 11:03:55] Them chi tiet don hang
+--------------------------------
+[2025-06-09 11:03:55] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 11:03:57] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 2
+--------------------------------
+[2025-06-09 11:04:00] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00004
+--------------------------------
+[2025-06-09 11:04:00] Them chi tiet don hang
+Mat hang MH00004 khong ton tai
+--------------------------------
+[2025-06-09 11:04:08] Xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:04:08] Xoa CTDH
+Bat dau xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:04:15] Xoa CTDH
+Nhap ma mat hang: MH00002
+--------------------------------
+[2025-06-09 11:04:15] Xoa CTDH
+Khong tim thay CTHD voi HD000003 va MH MH00002
+--------------------------------
+[2025-06-09 11:04:15] Xoa CTDH
+Hoan thanh xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:04:18] Hien thi chi tiet don hang
+--------------------------------
+[2025-06-09 11:04:18] Chi tiet
+HD000001 | MH00001 | SL: 10 | DG: 20000 | Thanh tien: 200000
+--------------------------------
+[2025-06-09 11:04:18] Chi tiet
+HD000001 | MH00002 | SL: 5 | DG: 5000 | Thanh tien: 25000
+--------------------------------
+[2025-06-09 11:04:18] Chi tiet
+HD000001 | MH00003 | SL: 5 | DG: 20000 | Thanh tien: 100000
+--------------------------------
+[2025-06-09 11:04:18] Chi tiet
+HD000001 | MH00005 | SL: 9 | DG: 20000 | Thanh tien: 180000
+--------------------------------
+[2025-06-09 11:04:18] Chi tiet
+HD000002 | MH00005 | SL: 2 | DG: 20000 | Thanh tien: 40000
+--------------------------------
+[2025-06-09 11:04:18] Hien thi CTHD
+Da hien thi 5 chi tiet don hang tu file CTDH.BIN
+--------------------------------
+[2025-06-09 11:04:30] Them chi tiet don hang
+--------------------------------
+[2025-06-09 11:04:30] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 11:04:31] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 3
+--------------------------------
+[2025-06-09 11:04:35] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00004
+--------------------------------
+[2025-06-09 11:04:35] Them chi tiet don hang
+Mat hang MH00004 khong ton tai
+--------------------------------
+[2025-06-09 11:04:37] Them chi tiet don hang
+--------------------------------
+[2025-06-09 11:04:37] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 11:04:39] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 3
+--------------------------------
+[2025-06-09 11:04:42] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00006
+--------------------------------
+[2025-06-09 11:04:43] Them chi tiet don hang
+Nguoi dung nhap so luong: 4
+--------------------------------
+[2025-06-09 11:04:43] Them chi tiet don hang
+Them CTDH thanh cong: HD000003, MH MH00006, SL 4, Don gia 100000, Thanh tien 400000
+--------------------------------
+[2025-06-09 11:04:43] DEBUG
+Hoa don truoc cap nhat: tong_tien = 0, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 11:04:43] DEBUG
+Sau khi cap nhat: tong_tien = 0, Tong thanh_toan = 0
+--------------------------------
+[2025-06-09 11:04:43] Them chi tiet don hang
+Cap nhat hoa don HD000003: Tong tien = 0, Tong thanh toan = 400000
+--------------------------------
+[2025-06-09 11:04:45] Them chi tiet don hang
+--------------------------------
+[2025-06-09 11:04:45] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 11:04:46] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 4
+--------------------------------
+[2025-06-09 11:04:49] Them chi tiet don hang
+Nguoi dung nhap ma mat hang: MH00007
+--------------------------------
+[2025-06-09 11:04:52] Them chi tiet don hang
+Nguoi dung nhap so luong: 7
+--------------------------------
+[2025-06-09 11:04:52] Them chi tiet don hang
+Them CTDH thanh cong: HD000004, MH MH00007, SL 7, Don gia 500, Thanh tien 3500
+--------------------------------
+[2025-06-09 11:04:52] DEBUG
+Hoa don truoc cap nhat: tong_tien = 0, chiet_khau = 0.00
+--------------------------------
+[2025-06-09 11:04:52] DEBUG
+Sau khi cap nhat: tong_tien = 0, Tong thanh_toan = 0
+--------------------------------
+[2025-06-09 11:04:52] Them chi tiet don hang
+Cap nhat hoa don HD000004: Tong tien = 0, Tong thanh toan = 3500
+--------------------------------
+[2025-06-09 11:04:54] Them chi tiet don hang
+--------------------------------
+[2025-06-09 11:04:54] Them chi tiet don hang
+Bat dau thêm chi tiet don hang moi
+--------------------------------
+[2025-06-09 11:04:56] Them chi tiet don hang
+Nguoi dung nhap so hoa don: 8
+--------------------------------
+[2025-06-09 11:04:56] Them chi tiet don hang
+Hoa don HD000008 khong ton tai
+--------------------------------
+[2025-06-09 11:05:01] Hien thi chi tiet don hang
+--------------------------------
+[2025-06-09 11:05:01] Chi tiet
+HD000001 | MH00001 | SL: 10 | DG: 20000 | Thanh tien: 200000
+--------------------------------
+[2025-06-09 11:05:01] Chi tiet
+HD000001 | MH00002 | SL: 5 | DG: 5000 | Thanh tien: 25000
+--------------------------------
+[2025-06-09 11:05:01] Chi tiet
+HD000001 | MH00003 | SL: 5 | DG: 20000 | Thanh tien: 100000
+--------------------------------
+[2025-06-09 11:05:01] Chi tiet
+HD000001 | MH00005 | SL: 9 | DG: 20000 | Thanh tien: 180000
+--------------------------------
+[2025-06-09 11:05:01] Chi tiet
+HD000002 | MH00005 | SL: 2 | DG: 20000 | Thanh tien: 40000
+--------------------------------
+[2025-06-09 11:05:01] Chi tiet
+HD000003 | MH00006 | SL: 4 | DG: 100000 | Thanh tien: 400000
+--------------------------------
+[2025-06-09 11:05:01] Chi tiet
+HD000004 | MH00007 | SL: 7 | DG: 500 | Thanh tien: 3500
+--------------------------------
+[2025-06-09 11:05:01] Hien thi CTHD
+Da hien thi 7 chi tiet don hang tu file CTDH.BIN
+--------------------------------
+[2025-06-09 11:07:28] Xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:07:28] Xoa CTDH
+Bat dau xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:07:33] Xoa CTDH
+Nhap ma mat hang: MH00004
+--------------------------------
+[2025-06-09 11:07:33] Xoa CTDH
+Khong tim thay CTHD voi HD000002 va MH MH00004
+--------------------------------
+[2025-06-09 11:07:33] Xoa CTDH
+Hoan thanh xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:07:37] Hien thi chi tiet don hang
+--------------------------------
+[2025-06-09 11:07:37] Chi tiet
+HD000001 | MH00001 | SL: 10 | DG: 20000 | Thanh tien: 200000
+--------------------------------
+[2025-06-09 11:07:37] Chi tiet
+HD000001 | MH00002 | SL: 5 | DG: 5000 | Thanh tien: 25000
+--------------------------------
+[2025-06-09 11:07:37] Chi tiet
+HD000001 | MH00003 | SL: 5 | DG: 20000 | Thanh tien: 100000
+--------------------------------
+[2025-06-09 11:07:37] Chi tiet
+HD000001 | MH00005 | SL: 9 | DG: 20000 | Thanh tien: 180000
+--------------------------------
+[2025-06-09 11:07:37] Chi tiet
+HD000002 | MH00005 | SL: 2 | DG: 20000 | Thanh tien: 40000
+--------------------------------
+[2025-06-09 11:07:37] Chi tiet
+HD000003 | MH00006 | SL: 4 | DG: 100000 | Thanh tien: 400000
+--------------------------------
+[2025-06-09 11:07:37] Chi tiet
+HD000004 | MH00007 | SL: 7 | DG: 500 | Thanh tien: 3500
+--------------------------------
+[2025-06-09 11:07:37] Hien thi CTHD
+Da hien thi 7 chi tiet don hang tu file CTDH.BIN
+--------------------------------
+[2025-06-09 11:07:43] Xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:07:43] Xoa CTDH
+Bat dau xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:07:49] Xoa CTDH
+Nhap ma mat hang: MH00005
+--------------------------------
+[2025-06-09 11:07:49] Xoa CTDH
+Da xoa CTHD HD000001, MH MH00005, SL 9, Thanh tien 180000
+--------------------------------
+[2025-06-09 11:07:49] Xoa CTDH
+Hoan thanh xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:08:35] Hien thi hoa don
+--------------------------------
+[2025-06-09 11:08:35] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 11:08:35] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 11:08:35] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/09/2021 | Tong tien: 325000 | Chiet khau: 10.00 | Thanh toan: 292500
+--------------------------------
+[2025-06-09 11:08:35] Hien thi danh sach hoa don
+HD000002 | Ngay: 10/2/2021 | Tong tien: 40000 | Chiet khau: 0.00 | Thanh toan: 40000
+--------------------------------
+[2025-06-09 11:08:35] Hien thi danh sach hoa don
+HD000003 | Ngay: 20/10/2005 | Tong tien: 400000 | Chiet khau: 0.00 | Thanh toan: 400000
+--------------------------------
+[2025-06-09 11:08:35] Hien thi danh sach hoa don
+HD000004 | Ngay: 20/10/2020 | Tong tien: 3500 | Chiet khau: 0.00 | Thanh toan: 3500
+--------------------------------
+[2025-06-09 11:08:35] Hien thi danh sach hoa don
+HD000005 | Ngay: 12/10/2020 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 11:08:35] Hien thi danh sach hoa don
+HD000006 | Ngay: 12/12/2020 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 11:08:35] Hien thi danh sach hoa don
+Tong cong: 6 hoa don
+--------------------------------
+[2025-06-09 11:08:47] Xoa hoa don
+--------------------------------
+[2025-06-09 11:08:48] Xoa hoa don
+Nguoi dung nhap so hoa don: 4
+--------------------------------
+[2025-06-09 11:08:48] Xoa hoa don
+Khong xoa duoc hoa don HD000004 vi co lien ket voi chi tiet don hang.
+--------------------------------
+[2025-06-09 11:08:56] Hien thi hoa don
+--------------------------------
+[2025-06-09 11:08:56] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 11:08:56] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 11:08:56] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/09/2021 | Tong tien: 325000 | Chiet khau: 10.00 | Thanh toan: 292500
+--------------------------------
+[2025-06-09 11:08:56] Hien thi danh sach hoa don
+HD000002 | Ngay: 10/2/2021 | Tong tien: 40000 | Chiet khau: 0.00 | Thanh toan: 40000
+--------------------------------
+[2025-06-09 11:08:56] Hien thi danh sach hoa don
+HD000003 | Ngay: 20/10/2005 | Tong tien: 400000 | Chiet khau: 0.00 | Thanh toan: 400000
+--------------------------------
+[2025-06-09 11:08:56] Hien thi danh sach hoa don
+HD000004 | Ngay: 20/10/2020 | Tong tien: 3500 | Chiet khau: 0.00 | Thanh toan: 3500
+--------------------------------
+[2025-06-09 11:08:56] Hien thi danh sach hoa don
+HD000005 | Ngay: 12/10/2020 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 11:08:56] Hien thi danh sach hoa don
+HD000006 | Ngay: 12/12/2020 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 11:08:56] Hien thi danh sach hoa don
+Tong cong: 6 hoa don
+--------------------------------
+[2025-06-09 11:09:01] Xoa hoa don
+--------------------------------
+[2025-06-09 11:09:02] Xoa hoa don
+Nguoi dung nhap so hoa don: 5
+--------------------------------
+[2025-06-09 11:09:02] Xoa hoa don
+Da xoa hoa don HD000005 thanh cong.
+--------------------------------
+[2025-06-09 11:10:54] Hien thi hoa don
+--------------------------------
+[2025-06-09 11:10:54] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 11:10:54] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 11:10:54] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/09/2021 | Tong tien: 325000 | Chiet khau: 10.00 | Thanh toan: 292500
+--------------------------------
+[2025-06-09 11:10:54] Hien thi danh sach hoa don
+HD000002 | Ngay: 10/2/2021 | Tong tien: 40000 | Chiet khau: 0.00 | Thanh toan: 40000
+--------------------------------
+[2025-06-09 11:10:54] Hien thi danh sach hoa don
+HD000003 | Ngay: 20/10/2005 | Tong tien: 400000 | Chiet khau: 0.00 | Thanh toan: 400000
+--------------------------------
+[2025-06-09 11:10:54] Hien thi danh sach hoa don
+HD000004 | Ngay: 20/10/2020 | Tong tien: 3500 | Chiet khau: 0.00 | Thanh toan: 3500
+--------------------------------
+[2025-06-09 11:10:54] Hien thi danh sach hoa don
+HD000006 | Ngay: 12/12/2020 | Tong tien: 0 | Chiet khau: 0.00 | Thanh toan: 0
+--------------------------------
+[2025-06-09 11:10:54] Hien thi danh sach hoa don
+Tong cong: 5 hoa don
+--------------------------------
+[2025-06-09 11:13:08] Thong ke theo ngay
+--------------------------------
+[2025-06-09 11:13:08] Thong ke doanh thu theo ngay - Bat dau
+--------------------------------
+[2025-06-09 11:13:13] Nhap ngay
+Ngay duoc nhap: 20/10/2020
+--------------------------------
+[2025-06-09 11:13:13] Hoa don
+HD000004 | Ngay: 20/10/2020 | Tong tien: 3500 | CK: 0 | Tong thanh toan: 3500.00
+--------------------------------
+[2025-06-09 11:13:13] Tong hop
+So hoa don: 1 | Tong doanh thu: 0.00
+--------------------------------
+[2025-06-09 11:13:13] Thong ke doanh thu theo ngay - Ket thuc
+Ngay: 20/10/2020
+--------------------------------
+[2025-06-09 11:14:07] Thong ke theo ngay
+--------------------------------
+[2025-06-09 11:14:07] Thong ke doanh thu theo ngay - Bat dau
+--------------------------------
+[2025-06-09 11:14:12] Nhap ngay
+Ngay duoc nhap: 20/10/2020
+--------------------------------
+[2025-06-09 11:14:12] Hoa don
+HD000004 | Ngay: 20/10/2020 | Tong tien: 3500 | CK: 0 | Tong thanh toan: 3500.00
+--------------------------------
+[2025-06-09 11:14:12] Tong hop
+So hoa don: 1 | Tong doanh thu: 0
+--------------------------------
+[2025-06-09 11:14:12] Thong ke doanh thu theo ngay - Ket thuc
+Ngay: 20/10/2020
+--------------------------------
+[2025-06-09 11:16:31] Thong ke theo ngay
+--------------------------------
+[2025-06-09 11:16:31] Thong ke doanh thu theo ngay - Bat dau
+--------------------------------
+[2025-06-09 11:16:34] Nhap ngay
+Ngay duoc nhap: 20/10/2020
+--------------------------------
+[2025-06-09 11:16:34] Hoa don
+HD000004 | Ngay: 20/10/2020 | Tong tien: 3500 | CK: 0 | Tong thanh toan: 3500.00
+--------------------------------
+[2025-06-09 11:16:34] Tong hop
+So hoa don: 1 | Tong doanh thu: 0
+--------------------------------
+[2025-06-09 11:16:34] Thong ke doanh thu theo ngay - Ket thuc
+Ngay: 20/10/2020
+--------------------------------
+[2025-06-09 11:17:06] Thong ke theo thang
+--------------------------------
+[2025-06-09 11:17:06] Thong ke doanh thu
+Nguoi dung nhap thang: 
+--------------------------------
+[2025-06-09 11:17:06] Loi nhap lieu
+Thang khong hop le: 
+--------------------------------
+[2025-06-09 11:17:12] Thong ke theo ngay
+--------------------------------
+[2025-06-09 11:17:12] Thong ke doanh thu theo ngay - Bat dau
+--------------------------------
+[2025-06-09 11:17:14] Loi nhap
+Ngay khong hop le: 
+--------------------------------
+[2025-06-09 11:17:27] Thong ke theo thang
+--------------------------------
+[2025-06-09 11:17:31] Thong ke doanh thu
+Nguoi dung nhap thang: 10/2021
+--------------------------------
+[2025-06-09 11:17:31] Mo file
+Mo file hoa don thanh cong: HD.BIN
+--------------------------------
+[2025-06-09 11:17:31] Dong file
+Da dong file: HD.BIN
+--------------------------------
+[2025-06-09 11:17:31] Thong ke hoan tat
+Thang: 10/2021 - So HD: 0 - Doanh thu: 0
+--------------------------------
+[2025-06-09 11:17:39] Thong ke theo thang
+--------------------------------
+[2025-06-09 11:17:39] Thong ke doanh thu
+Nguoi dung nhap thang: 
+--------------------------------
+[2025-06-09 11:17:39] Loi nhap lieu
+Thang khong hop le: 
+--------------------------------
+[2025-06-09 11:17:43] Thong ke theo thang
+--------------------------------
+[2025-06-09 11:17:47] Thong ke doanh thu
+Nguoi dung nhap thang: 10/2020
+--------------------------------
+[2025-06-09 11:17:47] Mo file
+Mo file hoa don thanh cong: HD.BIN
+--------------------------------
+[2025-06-09 11:17:47] Hoa don hop le
+HD000004 - Ngay: 20/10/2020, Tong tien: 3500, CK: 0.00, Tong Thanh Toan: 3500
+--------------------------------
+[2025-06-09 11:17:47] Dong file
+Da dong file: HD.BIN
+--------------------------------
+[2025-06-09 11:17:47] Thong ke hoan tat
+Thang: 10/2020 - So HD: 1 - Doanh thu: 3500
+--------------------------------
+[2025-06-09 11:18:24] Thong ke theo thang
+--------------------------------
+[2025-06-09 11:18:27] Thong ke doanh thu
+Nguoi dung nhap thang: 10/2020
+--------------------------------
+[2025-06-09 11:18:27] Mo file
+Mo file hoa don thanh cong: HD.BIN
+--------------------------------
+[2025-06-09 11:18:27] Hoa don hop le
+HD000004 - Ngay: 20/10/2020, Tong tien: 3500, CK: 0.00, Tong Thanh Toan: 3500
+--------------------------------
+[2025-06-09 11:18:27] Dong file
+Da dong file: HD.BIN
+--------------------------------
+[2025-06-09 11:18:27] Thong ke hoan tat
+Thang: 10/2020 - So HD: 1 - Doanh thu: 3500
+--------------------------------
+[2025-06-09 11:19:45] Thong ke theo nam
+--------------------------------
+[2025-06-09 11:19:52] Thong ke doanh thu
+Nguoi dung nhap nam: 2020
+--------------------------------
+[2025-06-09 11:19:52] Mo file
+Mo file hoa don thanh cong: HD.BIN
+--------------------------------
+[2025-06-09 11:19:52] Hoa don hop le
+HD000004 - Ngay: 20/10/2020, Tong tien: 3500, CK: 0.00, Tong Thanh Toan: 3500
+--------------------------------
+[2025-06-09 11:19:52] Hoa don hop le
+HD000006 - Ngay: 12/12/2020, Tong tien: 0, CK: 0.00, Tong Thanh Toan: 0
+--------------------------------
+[2025-06-09 11:19:52] Thong ke hoan tat
+Nam: 2020 - So HD: 2 - Doanh thu: 3500
+--------------------------------
+[2025-06-09 11:20:33] Thong ke theo nam
+--------------------------------
+[2025-06-09 11:20:35] Thong ke doanh thu
+Nguoi dung nhap nam: 2020
+--------------------------------
+[2025-06-09 11:20:35] Mo file
+Mo file hoa don thanh cong: HD.BIN
+--------------------------------
+[2025-06-09 11:20:35] Hoa don hop le
+HD000004 - Ngay: 20/10/2020, Tong tien: 3500, CK: 0.00, Tong Thanh Toan: 3500
+--------------------------------
+[2025-06-09 11:20:35] Hoa don hop le
+HD000006 - Ngay: 12/12/2020, Tong tien: 0, CK: 0.00, Tong Thanh Toan: 0
+--------------------------------
+[2025-06-09 11:20:35] Thong ke hoan tat
+Nam: 2020 - So HD: 2 - Doanh thu: 3500
+--------------------------------
+[2025-06-09 11:20:45] Thong ke theo nam
+--------------------------------
+[2025-06-09 11:20:48] Thong ke doanh thu
+Nguoi dung nhap nam: 2020
+--------------------------------
+[2025-06-09 11:20:48] Mo file
+Mo file hoa don thanh cong: HD.BIN
+--------------------------------
+[2025-06-09 11:20:48] Hoa don hop le
+HD000004 - Ngay: 20/10/2020, Tong tien: 3500, CK: 0.00, Tong Thanh Toan: 3500
+--------------------------------
+[2025-06-09 11:20:48] Hoa don hop le
+HD000006 - Ngay: 12/12/2020, Tong tien: 0, CK: 0.00, Tong Thanh Toan: 0
+--------------------------------
+[2025-06-09 11:20:48] Thong ke hoan tat
+Nam: 2020 - So HD: 2 - Doanh thu: 3500
+--------------------------------
+[2025-06-09 11:24:17] Sua mat hang
+--------------------------------
+[2025-06-09 11:24:21] Sua mat hang - Nhap ma mat hang
+MH00005
+--------------------------------
+[2025-06-09 11:24:21] Sua mat hang - Tim thay
+Thong tin hien tai: Ten: But xoa, Don vi: cai, Don gia: 20000, So luong: 28
+--------------------------------
+[2025-06-09 11:24:21] Sua mat hang - Thong tin hien tai
+Ten: But xoa, Don vi: cai, Don gia: 20000, So luong: 28
+--------------------------------
+[2025-06-09 11:24:54] Sua mat hang
+--------------------------------
+[2025-06-09 11:24:59] Sua mat hang - Nhap ma mat hang
+MH00005
+--------------------------------
+[2025-06-09 11:24:59] Sua mat hang - Tim thay
+Thong tin hien tai: Ten: But xoa, Don vi: cai, Don gia: 20000, So luong: 28
+--------------------------------
+[2025-06-09 11:24:59] Sua mat hang - Thong tin hien tai
+Ten: But xoa, Don vi: cai, Don gia: 20000, So luong: 28
+--------------------------------
+[2025-06-09 11:26:44] Sua mat hang
+--------------------------------
+[2025-06-09 11:26:47] Sua mat hang - Nhap ma mat hang
+MH0001
+--------------------------------
+[2025-06-09 11:26:47] Sua mat hang - Loi
+Ma mat hang khong dung dinh dang: MH0001
+--------------------------------
+[2025-06-09 11:26:50] Sua mat hang - Nhap ma mat hang
+MH00001
+--------------------------------
+[2025-06-09 11:26:50] Sua mat hang - Tim thay
+Thong tin hien tai: Ten: Bo do dung hoc tap, Don vi: bo, Don gia: 20000, So luong: 0
+--------------------------------
+[2025-06-09 11:26:50] Sua mat hang - Thong tin hien tai
+Ten: Bo do dung hoc tap, Don vi: bo, Don gia: 20000, So luong: 0
+--------------------------------
+[2025-06-09 11:27:15] Them mat hang
+--------------------------------
+[2025-06-09 11:27:19] Them mat hang - Nhap ma mat hang
+MH00010
+--------------------------------
+[2025-06-09 11:27:36] Them mat hang - Thong tin mat hang
+Ten: Dau an, Gia: 50000, So luong: 5
+--------------------------------
+[2025-06-09 11:27:39] Them mat hang
+Them mat hang thanh cong: MH00010
+--------------------------------
+[2025-06-09 11:27:40] Sua mat hang
+--------------------------------
+[2025-06-09 11:27:45] Sua mat hang - Nhap ma mat hang
+MH00001
+--------------------------------
+[2025-06-09 11:27:45] Sua mat hang - Tim thay
+Thong tin hien tai: Ten: Bo do dung hoc tap, Don vi: bo, Don gia: 20000, So luong: 0
+--------------------------------
+[2025-06-09 11:27:45] Sua mat hang - Thong tin hien tai
+Ten: Bo do dung hoc tap, Don vi: bo, Don gia: 20000, So luong: 0
+--------------------------------
+[2025-06-09 11:28:21] Sua mat hang
+--------------------------------
+[2025-06-09 11:28:24] Sua mat hang - Nhap ma mat hang
+MH00002
+--------------------------------
+[2025-06-09 11:28:24] Sua mat hang - Tim thay
+Thong tin hien tai: Ten: Tay, Don vi: chiec, Don gia: 5000, So luong: 35
+--------------------------------
+[2025-06-09 11:28:24] Sua mat hang - Thong tin hien tai
+Ten: Tay, Don vi: chiec, Don gia: 5000, So luong: 35
+--------------------------------
+[2025-06-09 11:28:45] Sua mat hang - Thong tin cap nhat
+Ten: Tay, Don vi: chiec, Don gia: 5000, So luong: 35
+--------------------------------
+[2025-06-09 11:30:16] Sua mat hang
+Cap nhat thanh cong: MH00002
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+Bat dau hien thi danh sach mat hang.
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+Ma so      Ten                  Don vi     Don gia              So luong            
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00002    Tay                  chiec      5000                 35                  
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00003    Hop but mau          hop        20000                33                  
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00005    But xoa              cai        20000                28                  
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00006    Cap sach             cai        100000               43                  
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00007    Ngoi but Thien Long  cai        500                  43                  
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00008    Hop dung but         hop        50000                10                  
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00009    Khan tay             chiec      40000                5                   
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00011    Gang tay             doi        30000                10                  
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00012    Sieu nhan            con        100000               10                  
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00015    Cong chua            con        100000               10                  
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00001    Bo do dung hoc tap   bo         20000                0                   
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+MH00010    Dau an               kg         50000                5                   
+--------------------------------
+[2025-06-09 11:30:18] Hien thi mat hang
+Ket thuc hien thi danh sach mat hang.
+--------------------------------
+[2025-06-09 11:31:11] Xoa hoa don
+--------------------------------
+[2025-06-09 11:31:13] Xoa hoa don
+Nguoi dung nhap so hoa don: 6
+--------------------------------
+[2025-06-09 11:31:13] Xoa hoa don
+Da xoa hoa don HD000006 thanh cong.
+--------------------------------
+[2025-06-09 11:31:17] Xoa hoa don
+--------------------------------
+[2025-06-09 11:31:19] Xoa hoa don
+Nguoi dung nhap so hoa don: 1
+--------------------------------
+[2025-06-09 11:31:19] Xoa hoa don
+Khong xoa duoc hoa don HD000001 vi co lien ket voi chi tiet don hang.
+--------------------------------
+[2025-06-09 11:31:22] Xoa hoa don
+--------------------------------
+[2025-06-09 11:31:23] Xoa hoa don
+Nguoi dung nhap so hoa don: 5
+--------------------------------
+[2025-06-09 11:31:23] Xoa hoa don
+Khong tim thay hoa don HD000005
+--------------------------------
+[2025-06-09 11:31:27] Xoa hoa don
+--------------------------------
+[2025-06-09 11:31:28] Xoa hoa don
+Nguoi dung nhap so hoa don: 7
+--------------------------------
+[2025-06-09 11:31:28] Xoa hoa don
+Khong tim thay hoa don HD000007
+--------------------------------
+[2025-06-09 11:31:31] Hien thi hoa don
+--------------------------------
+[2025-06-09 11:31:31] Hien thi danh sach hoa don
+Bat dau hien thi danh sach hoa don.
+--------------------------------
+[2025-06-09 11:31:31] Hien thi danh sach hoa don
+So HD      Ngay HD      Tong tien    Chiet khau   Tong thanh toan
+--------------------------------
+[2025-06-09 11:31:31] Hien thi danh sach hoa don
+HD000001 | Ngay: 10/09/2021 | Tong tien: 325000 | Chiet khau: 10.00 | Thanh toan: 292500
+--------------------------------
+[2025-06-09 11:31:31] Hien thi danh sach hoa don
+HD000002 | Ngay: 10/2/2021 | Tong tien: 40000 | Chiet khau: 0.00 | Thanh toan: 40000
+--------------------------------
+[2025-06-09 11:31:31] Hien thi danh sach hoa don
+HD000003 | Ngay: 20/10/2005 | Tong tien: 400000 | Chiet khau: 0.00 | Thanh toan: 400000
+--------------------------------
+[2025-06-09 11:31:31] Hien thi danh sach hoa don
+HD000004 | Ngay: 20/10/2020 | Tong tien: 3500 | Chiet khau: 0.00 | Thanh toan: 3500
+--------------------------------
+[2025-06-09 11:31:31] Hien thi danh sach hoa don
+Tong cong: 4 hoa don
+--------------------------------
+[2025-06-09 11:31:36] Them hoa don
+--------------------------------
+[2025-06-09 11:31:36] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 11:31:36] Them hoa don
+So hoa don duoc tao: HD000005
+--------------------------------
+[2025-06-09 11:31:43] Them hoa don
+Ngay hoa don: 20/10/2020
+--------------------------------
+[2025-06-09 11:31:43] Them hoa don
+Them thanh cong hoa don: HD000005 | Ngay: 20/10/2020 | Tong tien: 0 | Chiet khau: 0.00 | Tong thanh toan: 0
+--------------------------------
+[2025-06-09 11:31:45] Them hoa don
+--------------------------------
+[2025-06-09 11:31:45] Them hoa don
+Bat dau them hoa don moi
+--------------------------------
+[2025-06-09 11:31:45] Them hoa don
+So hoa don duoc tao: HD000006
+--------------------------------
+[2025-06-09 11:31:49] Them hoa don
+Ngay hoa don: 20/10/2020
+--------------------------------
+[2025-06-09 11:31:49] Them hoa don
+Them thanh cong hoa don: HD000006 | Ngay: 20/10/2020 | Tong tien: 0 | Chiet khau: 0.00 | Tong thanh toan: 0
+--------------------------------
+[2025-06-09 11:31:54] Xoa hoa don
+--------------------------------
+[2025-06-09 11:31:54] Xoa hoa don
+Nhap rong, yeu cau nhap lai.
+--------------------------------
+[2025-06-09 11:31:56] Xoa hoa don
+Nguoi dung nhap so hoa don: 6
+--------------------------------
+[2025-06-09 11:31:56] Xoa hoa don
+Da xoa hoa don HD000006 thanh cong.
+--------------------------------
+[2025-06-09 11:32:03] Xoa hoa don
+--------------------------------
+[2025-06-09 11:32:05] Xoa hoa don
+Nguoi dung nhap so hoa don: -5
+--------------------------------
+[2025-06-09 11:32:05] Xoa hoa don
+Khong tim thay hoa don HD-00005
+--------------------------------
+[2025-06-09 11:32:47] Xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:32:47] Xoa CTDH
+Bat dau xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:32:53] Xoa CTDH
+Nhap ma mat hang: MH00002
+--------------------------------
+[2025-06-09 11:32:53] Xoa CTDH
+Khong tim thay CTHD voi HD000005 va MH MH00002
+--------------------------------
+[2025-06-09 11:32:53] Xoa CTDH
+Hoan thanh xoa chi tiet don hang
+--------------------------------
+[2025-06-09 11:33:00] Hien thi chi tiet don hang
+--------------------------------
+[2025-06-09 11:33:00] Chi tiet
+HD000001 | MH00001 | SL: 10 | DG: 20000 | Thanh tien: 200000
+--------------------------------
+[2025-06-09 11:33:00] Chi tiet
+HD000001 | MH00002 | SL: 5 | DG: 5000 | Thanh tien: 25000
+--------------------------------
+[2025-06-09 11:33:00] Chi tiet
+HD000001 | MH00003 | SL: 5 | DG: 20000 | Thanh tien: 100000
+--------------------------------
+[2025-06-09 11:33:00] Chi tiet
+HD000001 | MH00005 | SL: 9 | DG: 20000 | Thanh tien: 180000
+--------------------------------
+[2025-06-09 11:33:00] Chi tiet
+HD000002 | MH00005 | SL: 2 | DG: 20000 | Thanh tien: 40000
+--------------------------------
+[2025-06-09 11:33:00] Chi tiet
+HD000003 | MH00006 | SL: 4 | DG: 100000 | Thanh tien: 400000
+--------------------------------
+[2025-06-09 11:33:00] Chi tiet
+HD000004 | MH00007 | SL: 7 | DG: 500 | Thanh tien: 3500
+--------------------------------
+[2025-06-09 11:33:00] Hien thi CTHD
+Da hien thi 7 chi tiet don hang tu file CTDH.BIN
+--------------------------------
